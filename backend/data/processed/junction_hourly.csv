@@ -1,0 +1,2280 @@
+junction_name,hour,count
+"BTP001 - 10th Cross, Dr. Rajkumar Road",0,234
+"BTP001 - 10th Cross, Dr. Rajkumar Road",1,207
+"BTP001 - 10th Cross, Dr. Rajkumar Road",2,171
+"BTP001 - 10th Cross, Dr. Rajkumar Road",3,235
+"BTP001 - 10th Cross, Dr. Rajkumar Road",4,351
+"BTP001 - 10th Cross, Dr. Rajkumar Road",5,277
+"BTP001 - 10th Cross, Dr. Rajkumar Road",6,131
+"BTP001 - 10th Cross, Dr. Rajkumar Road",7,78
+"BTP001 - 10th Cross, Dr. Rajkumar Road",8,114
+"BTP001 - 10th Cross, Dr. Rajkumar Road",9,48
+"BTP001 - 10th Cross, Dr. Rajkumar Road",10,16
+"BTP001 - 10th Cross, Dr. Rajkumar Road",11,4
+"BTP001 - 10th Cross, Dr. Rajkumar Road",12,12
+"BTP001 - 10th Cross, Dr. Rajkumar Road",19,39
+"BTP001 - 10th Cross, Dr. Rajkumar Road",20,173
+"BTP001 - 10th Cross, Dr. Rajkumar Road",21,240
+"BTP001 - 10th Cross, Dr. Rajkumar Road",22,217
+"BTP001 - 10th Cross, Dr. Rajkumar Road",23,265
+BTP006 - Navarang Bar Junction,0,9
+BTP006 - Navarang Bar Junction,2,6
+BTP006 - Navarang Bar Junction,4,6
+BTP006 - Navarang Bar Junction,5,4
+BTP006 - Navarang Bar Junction,7,1
+BTP006 - Navarang Bar Junction,19,1
+BTP006 - Navarang Bar Junction,20,2
+BTP006 - Navarang Bar Junction,21,7
+BTP006 - Navarang Bar Junction,22,2
+BTP006 - Navarang Bar Junction,23,9
+BTP008 - Navarang Theatre,0,106
+BTP008 - Navarang Theatre,1,189
+BTP008 - Navarang Theatre,2,160
+BTP008 - Navarang Theatre,3,143
+BTP008 - Navarang Theatre,4,159
+BTP008 - Navarang Theatre,5,115
+BTP008 - Navarang Theatre,6,83
+BTP008 - Navarang Theatre,7,22
+BTP008 - Navarang Theatre,8,28
+BTP008 - Navarang Theatre,9,14
+BTP008 - Navarang Theatre,19,8
+BTP008 - Navarang Theatre,20,19
+BTP008 - Navarang Theatre,21,19
+BTP008 - Navarang Theatre,22,43
+BTP008 - Navarang Theatre,23,82
+BTP009 - Prakash Nagar Junction,0,12
+BTP009 - Prakash Nagar Junction,1,9
+BTP009 - Prakash Nagar Junction,2,2
+BTP009 - Prakash Nagar Junction,4,16
+BTP009 - Prakash Nagar Junction,5,29
+BTP009 - Prakash Nagar Junction,6,36
+BTP009 - Prakash Nagar Junction,7,19
+BTP009 - Prakash Nagar Junction,8,2
+BTP009 - Prakash Nagar Junction,19,2
+BTP009 - Prakash Nagar Junction,20,2
+BTP009 - Prakash Nagar Junction,21,52
+BTP009 - Prakash Nagar Junction,22,70
+BTP009 - Prakash Nagar Junction,23,11
+BTP010 - Rajajinagar Entrance,0,64
+BTP010 - Rajajinagar Entrance,1,57
+BTP010 - Rajajinagar Entrance,2,45
+BTP010 - Rajajinagar Entrance,3,57
+BTP010 - Rajajinagar Entrance,4,86
+BTP010 - Rajajinagar Entrance,5,190
+BTP010 - Rajajinagar Entrance,6,133
+BTP010 - Rajajinagar Entrance,7,80
+BTP010 - Rajajinagar Entrance,8,7
+BTP010 - Rajajinagar Entrance,19,2
+BTP010 - Rajajinagar Entrance,20,17
+BTP010 - Rajajinagar Entrance,21,48
+BTP010 - Rajajinagar Entrance,22,87
+BTP010 - Rajajinagar Entrance,23,84
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",0,99
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",1,51
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",2,9
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",3,63
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",4,41
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",5,19
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",6,31
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",7,15
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",8,17
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",11,3
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",18,1
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",19,155
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",20,98
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",21,387
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",22,166
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",23,53
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",0,7
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",2,4
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",3,3
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",4,9
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",5,31
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",6,4
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",20,13
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",21,11
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",22,6
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",23,15
+"BTP016 - 5th Main Road, RPC Layout",0,99
+"BTP016 - 5th Main Road, RPC Layout",1,28
+"BTP016 - 5th Main Road, RPC Layout",2,94
+"BTP016 - 5th Main Road, RPC Layout",3,106
+"BTP016 - 5th Main Road, RPC Layout",4,311
+"BTP016 - 5th Main Road, RPC Layout",5,312
+"BTP016 - 5th Main Road, RPC Layout",6,360
+"BTP016 - 5th Main Road, RPC Layout",7,154
+"BTP016 - 5th Main Road, RPC Layout",8,28
+"BTP016 - 5th Main Road, RPC Layout",9,3
+"BTP016 - 5th Main Road, RPC Layout",12,3
+"BTP016 - 5th Main Road, RPC Layout",19,14
+"BTP016 - 5th Main Road, RPC Layout",20,72
+"BTP016 - 5th Main Road, RPC Layout",21,422
+"BTP016 - 5th Main Road, RPC Layout",22,276
+"BTP016 - 5th Main Road, RPC Layout",23,192
+BTP017 - Attiguppe Circle,0,12
+BTP017 - Attiguppe Circle,1,8
+BTP017 - Attiguppe Circle,2,19
+BTP017 - Attiguppe Circle,3,3
+BTP017 - Attiguppe Circle,4,32
+BTP017 - Attiguppe Circle,5,38
+BTP017 - Attiguppe Circle,6,165
+BTP017 - Attiguppe Circle,7,21
+BTP017 - Attiguppe Circle,8,1
+BTP017 - Attiguppe Circle,9,1
+BTP017 - Attiguppe Circle,20,6
+BTP017 - Attiguppe Circle,21,15
+BTP017 - Attiguppe Circle,22,35
+BTP017 - Attiguppe Circle,23,66
+BTP018 - Dhobi Ghat Junction,0,33
+BTP018 - Dhobi Ghat Junction,1,14
+BTP018 - Dhobi Ghat Junction,2,9
+BTP018 - Dhobi Ghat Junction,3,23
+BTP018 - Dhobi Ghat Junction,4,30
+BTP018 - Dhobi Ghat Junction,5,68
+BTP018 - Dhobi Ghat Junction,6,47
+BTP018 - Dhobi Ghat Junction,7,4
+BTP018 - Dhobi Ghat Junction,8,8
+BTP018 - Dhobi Ghat Junction,19,4
+BTP018 - Dhobi Ghat Junction,20,47
+BTP018 - Dhobi Ghat Junction,21,30
+BTP018 - Dhobi Ghat Junction,22,34
+BTP018 - Dhobi Ghat Junction,23,31
+BTP020 - Hosahalli Metro Station,0,472
+BTP020 - Hosahalli Metro Station,1,289
+BTP020 - Hosahalli Metro Station,2,288
+BTP020 - Hosahalli Metro Station,3,580
+BTP020 - Hosahalli Metro Station,4,279
+BTP020 - Hosahalli Metro Station,5,323
+BTP020 - Hosahalli Metro Station,6,184
+BTP020 - Hosahalli Metro Station,7,69
+BTP020 - Hosahalli Metro Station,8,9
+BTP020 - Hosahalli Metro Station,9,10
+BTP020 - Hosahalli Metro Station,10,7
+BTP020 - Hosahalli Metro Station,11,4
+BTP020 - Hosahalli Metro Station,19,33
+BTP020 - Hosahalli Metro Station,20,70
+BTP020 - Hosahalli Metro Station,21,293
+BTP020 - Hosahalli Metro Station,22,588
+BTP020 - Hosahalli Metro Station,23,603
+"BTP022 - Marenahalli Junction, Vijayanagar",0,82
+"BTP022 - Marenahalli Junction, Vijayanagar",1,89
+"BTP022 - Marenahalli Junction, Vijayanagar",2,62
+"BTP022 - Marenahalli Junction, Vijayanagar",3,89
+"BTP022 - Marenahalli Junction, Vijayanagar",4,126
+"BTP022 - Marenahalli Junction, Vijayanagar",5,213
+"BTP022 - Marenahalli Junction, Vijayanagar",6,107
+"BTP022 - Marenahalli Junction, Vijayanagar",7,48
+"BTP022 - Marenahalli Junction, Vijayanagar",8,4
+"BTP022 - Marenahalli Junction, Vijayanagar",19,14
+"BTP022 - Marenahalli Junction, Vijayanagar",20,27
+"BTP022 - Marenahalli Junction, Vijayanagar",21,49
+"BTP022 - Marenahalli Junction, Vijayanagar",22,115
+"BTP022 - Marenahalli Junction, Vijayanagar",23,132
+BTP023 - Mahalaxmi Layout Entrance,0,132
+BTP023 - Mahalaxmi Layout Entrance,1,118
+BTP023 - Mahalaxmi Layout Entrance,2,208
+BTP023 - Mahalaxmi Layout Entrance,3,102
+BTP023 - Mahalaxmi Layout Entrance,4,313
+BTP023 - Mahalaxmi Layout Entrance,5,431
+BTP023 - Mahalaxmi Layout Entrance,6,101
+BTP023 - Mahalaxmi Layout Entrance,7,40
+BTP023 - Mahalaxmi Layout Entrance,8,16
+BTP023 - Mahalaxmi Layout Entrance,9,6
+BTP023 - Mahalaxmi Layout Entrance,11,2
+BTP023 - Mahalaxmi Layout Entrance,19,13
+BTP023 - Mahalaxmi Layout Entrance,20,37
+BTP023 - Mahalaxmi Layout Entrance,21,90
+BTP023 - Mahalaxmi Layout Entrance,22,131
+BTP023 - Mahalaxmi Layout Entrance,23,67
+"BTP024 - NPS, Vijayanagar",0,20
+"BTP024 - NPS, Vijayanagar",1,94
+"BTP024 - NPS, Vijayanagar",2,37
+"BTP024 - NPS, Vijayanagar",3,60
+"BTP024 - NPS, Vijayanagar",4,37
+"BTP024 - NPS, Vijayanagar",5,43
+"BTP024 - NPS, Vijayanagar",6,51
+"BTP024 - NPS, Vijayanagar",7,20
+"BTP024 - NPS, Vijayanagar",8,16
+"BTP024 - NPS, Vijayanagar",9,4
+"BTP024 - NPS, Vijayanagar",19,3
+"BTP024 - NPS, Vijayanagar",20,16
+"BTP024 - NPS, Vijayanagar",21,81
+"BTP024 - NPS, Vijayanagar",22,97
+"BTP024 - NPS, Vijayanagar",23,53
+"BTP025 - Puttamma Choultry, Nagarbhavi",0,2
+"BTP025 - Puttamma Choultry, Nagarbhavi",1,1
+"BTP025 - Puttamma Choultry, Nagarbhavi",4,2
+"BTP025 - Puttamma Choultry, Nagarbhavi",5,5
+"BTP025 - Puttamma Choultry, Nagarbhavi",6,1
+"BTP025 - Puttamma Choultry, Nagarbhavi",7,2
+"BTP025 - Puttamma Choultry, Nagarbhavi",20,2
+"BTP025 - Puttamma Choultry, Nagarbhavi",21,6
+"BTP025 - Puttamma Choultry, Nagarbhavi",22,5
+"BTP025 - Puttamma Choultry, Nagarbhavi",23,1
+"BTP026 - 1st Block Junction, Rajajinagar",0,172
+"BTP026 - 1st Block Junction, Rajajinagar",1,127
+"BTP026 - 1st Block Junction, Rajajinagar",2,283
+"BTP026 - 1st Block Junction, Rajajinagar",3,194
+"BTP026 - 1st Block Junction, Rajajinagar",4,66
+"BTP026 - 1st Block Junction, Rajajinagar",5,76
+"BTP026 - 1st Block Junction, Rajajinagar",6,15
+"BTP026 - 1st Block Junction, Rajajinagar",7,4
+"BTP026 - 1st Block Junction, Rajajinagar",8,15
+"BTP026 - 1st Block Junction, Rajajinagar",9,15
+"BTP026 - 1st Block Junction, Rajajinagar",19,1
+"BTP026 - 1st Block Junction, Rajajinagar",20,11
+"BTP026 - 1st Block Junction, Rajajinagar",21,25
+"BTP026 - 1st Block Junction, Rajajinagar",22,23
+"BTP026 - 1st Block Junction, Rajajinagar",23,59
+BTP027 - Modi Bridge Junction,0,382
+BTP027 - Modi Bridge Junction,1,602
+BTP027 - Modi Bridge Junction,2,525
+BTP027 - Modi Bridge Junction,3,524
+BTP027 - Modi Bridge Junction,4,458
+BTP027 - Modi Bridge Junction,5,482
+BTP027 - Modi Bridge Junction,6,296
+BTP027 - Modi Bridge Junction,7,80
+BTP027 - Modi Bridge Junction,8,49
+BTP027 - Modi Bridge Junction,9,50
+BTP027 - Modi Bridge Junction,12,1
+BTP027 - Modi Bridge Junction,13,4
+BTP027 - Modi Bridge Junction,15,2
+BTP027 - Modi Bridge Junction,19,43
+BTP027 - Modi Bridge Junction,20,103
+BTP027 - Modi Bridge Junction,21,260
+BTP027 - Modi Bridge Junction,22,406
+BTP027 - Modi Bridge Junction,23,317
+BTP028 - Vijayanagar Bus Stand Junction,0,33
+BTP028 - Vijayanagar Bus Stand Junction,1,32
+BTP028 - Vijayanagar Bus Stand Junction,2,25
+BTP028 - Vijayanagar Bus Stand Junction,3,82
+BTP028 - Vijayanagar Bus Stand Junction,4,151
+BTP028 - Vijayanagar Bus Stand Junction,5,109
+BTP028 - Vijayanagar Bus Stand Junction,6,83
+BTP028 - Vijayanagar Bus Stand Junction,7,9
+BTP028 - Vijayanagar Bus Stand Junction,8,3
+BTP028 - Vijayanagar Bus Stand Junction,19,16
+BTP028 - Vijayanagar Bus Stand Junction,20,60
+BTP028 - Vijayanagar Bus Stand Junction,21,23
+BTP028 - Vijayanagar Bus Stand Junction,22,74
+BTP028 - Vijayanagar Bus Stand Junction,23,54
+BTP030 - Mekhri Circle,0,8
+BTP030 - Mekhri Circle,1,2
+BTP030 - Mekhri Circle,2,15
+BTP030 - Mekhri Circle,3,6
+BTP030 - Mekhri Circle,4,4
+BTP030 - Mekhri Circle,5,2
+BTP030 - Mekhri Circle,6,11
+BTP030 - Mekhri Circle,7,2
+BTP030 - Mekhri Circle,8,5
+BTP030 - Mekhri Circle,19,3
+BTP030 - Mekhri Circle,20,5
+BTP030 - Mekhri Circle,21,14
+BTP030 - Mekhri Circle,22,2
+BTP030 - Mekhri Circle,23,8
+BTP032 - Windsor Circle,0,197
+BTP032 - Windsor Circle,1,86
+BTP032 - Windsor Circle,2,292
+BTP032 - Windsor Circle,3,218
+BTP032 - Windsor Circle,4,224
+BTP032 - Windsor Circle,5,101
+BTP032 - Windsor Circle,6,22
+BTP032 - Windsor Circle,7,18
+BTP032 - Windsor Circle,8,4
+BTP032 - Windsor Circle,9,2
+BTP032 - Windsor Circle,19,55
+BTP032 - Windsor Circle,20,155
+BTP032 - Windsor Circle,21,479
+BTP032 - Windsor Circle,22,579
+BTP032 - Windsor Circle,23,317
+"BTP033 - Sophia High School, Sankey Road",0,18
+"BTP033 - Sophia High School, Sankey Road",1,2
+"BTP033 - Sophia High School, Sankey Road",2,28
+"BTP033 - Sophia High School, Sankey Road",3,19
+"BTP033 - Sophia High School, Sankey Road",4,15
+"BTP033 - Sophia High School, Sankey Road",5,4
+"BTP033 - Sophia High School, Sankey Road",6,5
+"BTP033 - Sophia High School, Sankey Road",9,1
+"BTP033 - Sophia High School, Sankey Road",19,26
+"BTP033 - Sophia High School, Sankey Road",20,18
+"BTP033 - Sophia High School, Sankey Road",21,22
+"BTP033 - Sophia High School, Sankey Road",22,28
+"BTP033 - Sophia High School, Sankey Road",23,22
+BTP034 - LRDE Junction,0,49
+BTP034 - LRDE Junction,1,12
+BTP034 - LRDE Junction,2,40
+BTP034 - LRDE Junction,3,29
+BTP034 - LRDE Junction,4,27
+BTP034 - LRDE Junction,5,14
+BTP034 - LRDE Junction,6,3
+BTP034 - LRDE Junction,8,1
+BTP034 - LRDE Junction,19,2
+BTP034 - LRDE Junction,20,4
+BTP034 - LRDE Junction,21,1
+BTP034 - LRDE Junction,22,19
+BTP034 - LRDE Junction,23,16
+BTP035 - Basaweshwara Circle (LH) Junction,0,4
+BTP035 - Basaweshwara Circle (LH) Junction,1,3
+BTP035 - Basaweshwara Circle (LH) Junction,2,5
+BTP035 - Basaweshwara Circle (LH) Junction,3,3
+BTP035 - Basaweshwara Circle (LH) Junction,4,3
+BTP035 - Basaweshwara Circle (LH) Junction,5,1
+BTP035 - Basaweshwara Circle (LH) Junction,7,2
+BTP035 - Basaweshwara Circle (LH) Junction,8,1
+BTP035 - Basaweshwara Circle (LH) Junction,19,3
+BTP035 - Basaweshwara Circle (LH) Junction,20,2
+BTP035 - Basaweshwara Circle (LH) Junction,21,1
+BTP035 - Basaweshwara Circle (LH) Junction,22,3
+BTP035 - Basaweshwara Circle (LH) Junction,23,5
+BTP036 - Police Thimmaiah Circle (GPO),0,12
+BTP036 - Police Thimmaiah Circle (GPO),1,7
+BTP036 - Police Thimmaiah Circle (GPO),2,17
+BTP036 - Police Thimmaiah Circle (GPO),3,3
+BTP036 - Police Thimmaiah Circle (GPO),4,3
+BTP036 - Police Thimmaiah Circle (GPO),5,6
+BTP036 - Police Thimmaiah Circle (GPO),6,2
+BTP036 - Police Thimmaiah Circle (GPO),7,1
+BTP036 - Police Thimmaiah Circle (GPO),8,4
+BTP036 - Police Thimmaiah Circle (GPO),20,6
+BTP036 - Police Thimmaiah Circle (GPO),21,5
+BTP036 - Police Thimmaiah Circle (GPO),22,3
+BTP036 - Police Thimmaiah Circle (GPO),23,14
+BTP037 - KR Circle,0,22
+BTP037 - KR Circle,1,34
+BTP037 - KR Circle,2,35
+BTP037 - KR Circle,3,32
+BTP037 - KR Circle,4,15
+BTP037 - KR Circle,5,8
+BTP037 - KR Circle,6,6
+BTP037 - KR Circle,7,2
+BTP037 - KR Circle,8,5
+BTP037 - KR Circle,18,1
+BTP037 - KR Circle,21,23
+BTP037 - KR Circle,22,21
+BTP037 - KR Circle,23,35
+BTP038 - Mysore Bank Junction,0,142
+BTP038 - Mysore Bank Junction,1,169
+BTP038 - Mysore Bank Junction,2,209
+BTP038 - Mysore Bank Junction,3,281
+BTP038 - Mysore Bank Junction,4,300
+BTP038 - Mysore Bank Junction,5,219
+BTP038 - Mysore Bank Junction,6,183
+BTP038 - Mysore Bank Junction,7,18
+BTP038 - Mysore Bank Junction,8,9
+BTP038 - Mysore Bank Junction,9,17
+BTP038 - Mysore Bank Junction,11,12
+BTP038 - Mysore Bank Junction,19,16
+BTP038 - Mysore Bank Junction,20,19
+BTP038 - Mysore Bank Junction,21,48
+BTP038 - Mysore Bank Junction,22,112
+BTP038 - Mysore Bank Junction,23,267
+BTP040 - Elite Junction,0,935
+BTP040 - Elite Junction,1,754
+BTP040 - Elite Junction,2,959
+BTP040 - Elite Junction,3,1717
+BTP040 - Elite Junction,4,1419
+BTP040 - Elite Junction,5,1112
+BTP040 - Elite Junction,6,730
+BTP040 - Elite Junction,7,371
+BTP040 - Elite Junction,8,230
+BTP040 - Elite Junction,9,107
+BTP040 - Elite Junction,10,1
+BTP040 - Elite Junction,11,1
+BTP040 - Elite Junction,16,3
+BTP040 - Elite Junction,17,1
+BTP040 - Elite Junction,18,2
+BTP040 - Elite Junction,19,430
+BTP040 - Elite Junction,20,458
+BTP040 - Elite Junction,21,444
+BTP040 - Elite Junction,22,399
+BTP040 - Elite Junction,23,645
+BTP041 - Gopal Gowda Circle,0,29
+BTP041 - Gopal Gowda Circle,1,31
+BTP041 - Gopal Gowda Circle,2,17
+BTP041 - Gopal Gowda Circle,3,9
+BTP041 - Gopal Gowda Circle,4,8
+BTP041 - Gopal Gowda Circle,5,51
+BTP041 - Gopal Gowda Circle,6,3
+BTP041 - Gopal Gowda Circle,18,25
+BTP041 - Gopal Gowda Circle,19,27
+BTP041 - Gopal Gowda Circle,20,74
+BTP041 - Gopal Gowda Circle,21,86
+BTP041 - Gopal Gowda Circle,22,10
+BTP041 - Gopal Gowda Circle,23,8
+BTP042 - Minsk Square Junction (CTO),0,214
+BTP042 - Minsk Square Junction (CTO),1,77
+BTP042 - Minsk Square Junction (CTO),2,171
+BTP042 - Minsk Square Junction (CTO),3,341
+BTP042 - Minsk Square Junction (CTO),4,111
+BTP042 - Minsk Square Junction (CTO),5,122
+BTP042 - Minsk Square Junction (CTO),6,127
+BTP042 - Minsk Square Junction (CTO),7,15
+BTP042 - Minsk Square Junction (CTO),8,1
+BTP042 - Minsk Square Junction (CTO),9,22
+BTP042 - Minsk Square Junction (CTO),11,2
+BTP042 - Minsk Square Junction (CTO),12,2
+BTP042 - Minsk Square Junction (CTO),18,1
+BTP042 - Minsk Square Junction (CTO),20,13
+BTP042 - Minsk Square Junction (CTO),21,55
+BTP042 - Minsk Square Junction (CTO),22,317
+BTP042 - Minsk Square Junction (CTO),23,453
+BTP043 - Upparpet Junction,0,238
+BTP043 - Upparpet Junction,1,150
+BTP043 - Upparpet Junction,2,241
+BTP043 - Upparpet Junction,3,191
+BTP043 - Upparpet Junction,4,194
+BTP043 - Upparpet Junction,5,157
+BTP043 - Upparpet Junction,6,101
+BTP043 - Upparpet Junction,7,78
+BTP043 - Upparpet Junction,8,21
+BTP043 - Upparpet Junction,9,2
+BTP043 - Upparpet Junction,11,2
+BTP043 - Upparpet Junction,16,3
+BTP043 - Upparpet Junction,19,144
+BTP043 - Upparpet Junction,20,30
+BTP043 - Upparpet Junction,21,57
+BTP043 - Upparpet Junction,22,55
+BTP043 - Upparpet Junction,23,122
+BTP044 - Sagar Theatre Junction,0,932
+BTP044 - Sagar Theatre Junction,1,653
+BTP044 - Sagar Theatre Junction,2,1000
+BTP044 - Sagar Theatre Junction,3,1677
+BTP044 - Sagar Theatre Junction,4,1457
+BTP044 - Sagar Theatre Junction,5,1154
+BTP044 - Sagar Theatre Junction,6,697
+BTP044 - Sagar Theatre Junction,7,332
+BTP044 - Sagar Theatre Junction,8,184
+BTP044 - Sagar Theatre Junction,9,56
+BTP044 - Sagar Theatre Junction,11,1
+BTP044 - Sagar Theatre Junction,19,369
+BTP044 - Sagar Theatre Junction,20,390
+BTP044 - Sagar Theatre Junction,21,340
+BTP044 - Sagar Theatre Junction,22,528
+BTP044 - Sagar Theatre Junction,23,779
+BTP045 - Danvanthri Road Junction,0,229
+BTP045 - Danvanthri Road Junction,1,138
+BTP045 - Danvanthri Road Junction,2,226
+BTP045 - Danvanthri Road Junction,3,296
+BTP045 - Danvanthri Road Junction,4,350
+BTP045 - Danvanthri Road Junction,5,371
+BTP045 - Danvanthri Road Junction,6,326
+BTP045 - Danvanthri Road Junction,7,130
+BTP045 - Danvanthri Road Junction,8,167
+BTP045 - Danvanthri Road Junction,9,92
+BTP045 - Danvanthri Road Junction,10,10
+BTP045 - Danvanthri Road Junction,11,2
+BTP045 - Danvanthri Road Junction,12,1
+BTP045 - Danvanthri Road Junction,18,18
+BTP045 - Danvanthri Road Junction,19,119
+BTP045 - Danvanthri Road Junction,20,101
+BTP045 - Danvanthri Road Junction,21,228
+BTP045 - Danvanthri Road Junction,22,152
+BTP045 - Danvanthri Road Junction,23,225
+BTP047 - Vidhan Soudha Metro Station,0,27
+BTP047 - Vidhan Soudha Metro Station,1,7
+BTP047 - Vidhan Soudha Metro Station,2,9
+BTP047 - Vidhan Soudha Metro Station,3,19
+BTP047 - Vidhan Soudha Metro Station,4,21
+BTP047 - Vidhan Soudha Metro Station,5,44
+BTP047 - Vidhan Soudha Metro Station,6,26
+BTP047 - Vidhan Soudha Metro Station,7,3
+BTP047 - Vidhan Soudha Metro Station,19,2
+BTP047 - Vidhan Soudha Metro Station,20,10
+BTP047 - Vidhan Soudha Metro Station,21,5
+BTP047 - Vidhan Soudha Metro Station,22,8
+BTP047 - Vidhan Soudha Metro Station,23,19
+BTP048 - Shanthala Junction,0,142
+BTP048 - Shanthala Junction,1,92
+BTP048 - Shanthala Junction,2,242
+BTP048 - Shanthala Junction,3,91
+BTP048 - Shanthala Junction,4,102
+BTP048 - Shanthala Junction,5,82
+BTP048 - Shanthala Junction,6,102
+BTP048 - Shanthala Junction,7,43
+BTP048 - Shanthala Junction,8,32
+BTP048 - Shanthala Junction,9,20
+BTP048 - Shanthala Junction,10,10
+BTP048 - Shanthala Junction,11,4
+BTP048 - Shanthala Junction,16,5
+BTP048 - Shanthala Junction,19,163
+BTP048 - Shanthala Junction,20,171
+BTP048 - Shanthala Junction,21,115
+BTP048 - Shanthala Junction,22,70
+BTP048 - Shanthala Junction,23,107
+BTP051 - Safina Plaza Junction,0,709
+BTP051 - Safina Plaza Junction,1,662
+BTP051 - Safina Plaza Junction,2,2023
+BTP051 - Safina Plaza Junction,3,2003
+BTP051 - Safina Plaza Junction,4,2696
+BTP051 - Safina Plaza Junction,5,2972
+BTP051 - Safina Plaza Junction,6,1863
+BTP051 - Safina Plaza Junction,7,965
+BTP051 - Safina Plaza Junction,8,734
+BTP051 - Safina Plaza Junction,9,377
+BTP051 - Safina Plaza Junction,10,17
+BTP051 - Safina Plaza Junction,11,1
+BTP051 - Safina Plaza Junction,12,4
+BTP051 - Safina Plaza Junction,18,3
+BTP051 - Safina Plaza Junction,19,16
+BTP051 - Safina Plaza Junction,20,9
+BTP051 - Safina Plaza Junction,21,10
+BTP051 - Safina Plaza Junction,22,77
+BTP051 - Safina Plaza Junction,23,308
+BTP052 - CID Carlton House Junction,0,14
+BTP052 - CID Carlton House Junction,1,22
+BTP052 - CID Carlton House Junction,2,34
+BTP052 - CID Carlton House Junction,3,19
+BTP052 - CID Carlton House Junction,4,17
+BTP052 - CID Carlton House Junction,5,18
+BTP052 - CID Carlton House Junction,6,5
+BTP052 - CID Carlton House Junction,7,7
+BTP052 - CID Carlton House Junction,8,2
+BTP052 - CID Carlton House Junction,20,1
+BTP052 - CID Carlton House Junction,21,7
+BTP052 - CID Carlton House Junction,22,5
+BTP052 - CID Carlton House Junction,23,47
+BTP053 - Three Let Junction,0,2
+BTP053 - Three Let Junction,1,1
+BTP053 - Three Let Junction,2,3
+BTP053 - Three Let Junction,3,3
+BTP053 - Three Let Junction,4,19
+BTP053 - Three Let Junction,5,5
+BTP053 - Three Let Junction,6,4
+BTP053 - Three Let Junction,8,1
+BTP053 - Three Let Junction,19,2
+BTP053 - Three Let Junction,20,4
+BTP053 - Three Let Junction,21,1
+BTP053 - Three Let Junction,22,3
+BTP053 - Three Let Junction,23,3
+BTP054 - Shivananda Circle,0,30
+BTP054 - Shivananda Circle,1,56
+BTP054 - Shivananda Circle,2,157
+BTP054 - Shivananda Circle,3,87
+BTP054 - Shivananda Circle,4,70
+BTP054 - Shivananda Circle,5,94
+BTP054 - Shivananda Circle,6,56
+BTP054 - Shivananda Circle,7,29
+BTP054 - Shivananda Circle,8,6
+BTP054 - Shivananda Circle,9,7
+BTP054 - Shivananda Circle,10,1
+BTP054 - Shivananda Circle,19,4
+BTP054 - Shivananda Circle,20,13
+BTP054 - Shivananda Circle,21,33
+BTP054 - Shivananda Circle,22,53
+BTP054 - Shivananda Circle,23,55
+BTP057 - Anand Rao Junction,0,227
+BTP057 - Anand Rao Junction,1,179
+BTP057 - Anand Rao Junction,2,271
+BTP057 - Anand Rao Junction,3,491
+BTP057 - Anand Rao Junction,4,353
+BTP057 - Anand Rao Junction,5,317
+BTP057 - Anand Rao Junction,6,256
+BTP057 - Anand Rao Junction,7,140
+BTP057 - Anand Rao Junction,8,138
+BTP057 - Anand Rao Junction,9,89
+BTP057 - Anand Rao Junction,10,17
+BTP057 - Anand Rao Junction,11,3
+BTP057 - Anand Rao Junction,18,3
+BTP057 - Anand Rao Junction,19,318
+BTP057 - Anand Rao Junction,20,256
+BTP057 - Anand Rao Junction,21,398
+BTP057 - Anand Rao Junction,22,220
+BTP057 - Anand Rao Junction,23,259
+BTP058 - Subbanna Junction,0,277
+BTP058 - Subbanna Junction,1,228
+BTP058 - Subbanna Junction,2,424
+BTP058 - Subbanna Junction,3,388
+BTP058 - Subbanna Junction,4,289
+BTP058 - Subbanna Junction,5,317
+BTP058 - Subbanna Junction,6,176
+BTP058 - Subbanna Junction,7,29
+BTP058 - Subbanna Junction,8,27
+BTP058 - Subbanna Junction,9,20
+BTP058 - Subbanna Junction,19,1390
+BTP058 - Subbanna Junction,20,756
+BTP058 - Subbanna Junction,21,316
+BTP058 - Subbanna Junction,22,251
+BTP058 - Subbanna Junction,23,301
+BTP061 - Bhashyam Circle,0,94
+BTP061 - Bhashyam Circle,1,40
+BTP061 - Bhashyam Circle,2,188
+BTP061 - Bhashyam Circle,3,148
+BTP061 - Bhashyam Circle,4,89
+BTP061 - Bhashyam Circle,5,71
+BTP061 - Bhashyam Circle,6,87
+BTP061 - Bhashyam Circle,7,28
+BTP061 - Bhashyam Circle,19,6
+BTP061 - Bhashyam Circle,20,25
+BTP061 - Bhashyam Circle,21,62
+BTP061 - Bhashyam Circle,22,106
+BTP061 - Bhashyam Circle,23,86
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",0,22
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",1,28
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",2,16
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",3,17
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",4,39
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",5,72
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",6,61
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",7,26
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",8,3
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",19,4
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",20,35
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",21,28
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",22,36
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",23,38
+BTP063 - Siddalingaiah Circle,0,72
+BTP063 - Siddalingaiah Circle,1,40
+BTP063 - Siddalingaiah Circle,2,131
+BTP063 - Siddalingaiah Circle,3,113
+BTP063 - Siddalingaiah Circle,4,123
+BTP063 - Siddalingaiah Circle,5,161
+BTP063 - Siddalingaiah Circle,6,133
+BTP063 - Siddalingaiah Circle,7,31
+BTP063 - Siddalingaiah Circle,8,5
+BTP063 - Siddalingaiah Circle,9,4
+BTP063 - Siddalingaiah Circle,19,11
+BTP063 - Siddalingaiah Circle,20,52
+BTP063 - Siddalingaiah Circle,21,72
+BTP063 - Siddalingaiah Circle,22,44
+BTP063 - Siddalingaiah Circle,23,68
+BTP064 - Devanga Hostel Junction,0,10
+BTP064 - Devanga Hostel Junction,1,8
+BTP064 - Devanga Hostel Junction,2,9
+BTP064 - Devanga Hostel Junction,3,7
+BTP064 - Devanga Hostel Junction,4,13
+BTP064 - Devanga Hostel Junction,5,7
+BTP064 - Devanga Hostel Junction,6,3
+BTP064 - Devanga Hostel Junction,20,1
+BTP064 - Devanga Hostel Junction,21,10
+BTP064 - Devanga Hostel Junction,22,17
+BTP064 - Devanga Hostel Junction,23,19
+BTP067 - Jai Muni Rao Circle,0,21
+BTP067 - Jai Muni Rao Circle,1,8
+BTP067 - Jai Muni Rao Circle,2,32
+BTP067 - Jai Muni Rao Circle,3,27
+BTP067 - Jai Muni Rao Circle,4,46
+BTP067 - Jai Muni Rao Circle,5,96
+BTP067 - Jai Muni Rao Circle,6,57
+BTP067 - Jai Muni Rao Circle,7,6
+BTP067 - Jai Muni Rao Circle,9,2
+BTP067 - Jai Muni Rao Circle,20,3
+BTP067 - Jai Muni Rao Circle,21,55
+BTP067 - Jai Muni Rao Circle,22,36
+BTP067 - Jai Muni Rao Circle,23,20
+BTP068 - Veeresh Theatre Junction,0,1
+BTP068 - Veeresh Theatre Junction,1,20
+BTP068 - Veeresh Theatre Junction,2,25
+BTP068 - Veeresh Theatre Junction,3,15
+BTP068 - Veeresh Theatre Junction,4,51
+BTP068 - Veeresh Theatre Junction,5,126
+BTP068 - Veeresh Theatre Junction,6,68
+BTP068 - Veeresh Theatre Junction,7,6
+BTP068 - Veeresh Theatre Junction,9,11
+BTP068 - Veeresh Theatre Junction,19,13
+BTP068 - Veeresh Theatre Junction,20,8
+BTP068 - Veeresh Theatre Junction,21,57
+BTP068 - Veeresh Theatre Junction,22,28
+BTP068 - Veeresh Theatre Junction,23,75
+BTP069 - MC Circle,0,96
+BTP069 - MC Circle,1,35
+BTP069 - MC Circle,2,63
+BTP069 - MC Circle,3,99
+BTP069 - MC Circle,4,123
+BTP069 - MC Circle,5,148
+BTP069 - MC Circle,6,101
+BTP069 - MC Circle,7,10
+BTP069 - MC Circle,8,8
+BTP069 - MC Circle,9,7
+BTP069 - MC Circle,10,2
+BTP069 - MC Circle,11,7
+BTP069 - MC Circle,19,6
+BTP069 - MC Circle,20,17
+BTP069 - MC Circle,21,127
+BTP069 - MC Circle,22,89
+BTP069 - MC Circle,23,137
+"BTP070 - Cholurpalya Junction, Magadi Road",0,102
+"BTP070 - Cholurpalya Junction, Magadi Road",1,146
+"BTP070 - Cholurpalya Junction, Magadi Road",2,160
+"BTP070 - Cholurpalya Junction, Magadi Road",3,110
+"BTP070 - Cholurpalya Junction, Magadi Road",4,286
+"BTP070 - Cholurpalya Junction, Magadi Road",5,391
+"BTP070 - Cholurpalya Junction, Magadi Road",6,481
+"BTP070 - Cholurpalya Junction, Magadi Road",7,217
+"BTP070 - Cholurpalya Junction, Magadi Road",8,99
+"BTP070 - Cholurpalya Junction, Magadi Road",9,6
+"BTP070 - Cholurpalya Junction, Magadi Road",11,1
+"BTP070 - Cholurpalya Junction, Magadi Road",19,2
+"BTP070 - Cholurpalya Junction, Magadi Road",20,13
+"BTP070 - Cholurpalya Junction, Magadi Road",21,91
+"BTP070 - Cholurpalya Junction, Magadi Road",22,113
+"BTP070 - Cholurpalya Junction, Magadi Road",23,54
+BTP071 - Prasanna Junction,0,72
+BTP071 - Prasanna Junction,1,79
+BTP071 - Prasanna Junction,2,36
+BTP071 - Prasanna Junction,3,23
+BTP071 - Prasanna Junction,4,76
+BTP071 - Prasanna Junction,5,74
+BTP071 - Prasanna Junction,6,180
+BTP071 - Prasanna Junction,7,61
+BTP071 - Prasanna Junction,8,10
+BTP071 - Prasanna Junction,9,3
+BTP071 - Prasanna Junction,10,2
+BTP071 - Prasanna Junction,19,3
+BTP071 - Prasanna Junction,20,3
+BTP071 - Prasanna Junction,21,28
+BTP071 - Prasanna Junction,22,35
+BTP071 - Prasanna Junction,23,36
+BTP074 - Leprosy Hospital Junction,0,44
+BTP074 - Leprosy Hospital Junction,1,20
+BTP074 - Leprosy Hospital Junction,2,112
+BTP074 - Leprosy Hospital Junction,3,67
+BTP074 - Leprosy Hospital Junction,4,93
+BTP074 - Leprosy Hospital Junction,5,135
+BTP074 - Leprosy Hospital Junction,6,118
+BTP074 - Leprosy Hospital Junction,7,48
+BTP074 - Leprosy Hospital Junction,8,34
+BTP074 - Leprosy Hospital Junction,9,6
+BTP074 - Leprosy Hospital Junction,15,2
+BTP074 - Leprosy Hospital Junction,18,1
+BTP074 - Leprosy Hospital Junction,19,2
+BTP074 - Leprosy Hospital Junction,20,27
+BTP074 - Leprosy Hospital Junction,21,109
+BTP074 - Leprosy Hospital Junction,22,155
+BTP074 - Leprosy Hospital Junction,23,74
+BTP075 - Police Corner,0,10
+BTP075 - Police Corner,1,7
+BTP075 - Police Corner,2,39
+BTP075 - Police Corner,3,49
+BTP075 - Police Corner,4,12
+BTP075 - Police Corner,5,24
+BTP075 - Police Corner,6,6
+BTP075 - Police Corner,7,1
+BTP075 - Police Corner,11,1
+BTP075 - Police Corner,21,1
+BTP075 - Police Corner,22,13
+BTP075 - Police Corner,23,25
+BTP076 - Hudson Circle,0,38
+BTP076 - Hudson Circle,1,38
+BTP076 - Hudson Circle,2,17
+BTP076 - Hudson Circle,3,21
+BTP076 - Hudson Circle,4,58
+BTP076 - Hudson Circle,5,64
+BTP076 - Hudson Circle,6,13
+BTP076 - Hudson Circle,7,3
+BTP076 - Hudson Circle,17,8
+BTP076 - Hudson Circle,18,1
+BTP076 - Hudson Circle,19,3
+BTP076 - Hudson Circle,20,7
+BTP076 - Hudson Circle,21,58
+BTP076 - Hudson Circle,22,39
+BTP076 - Hudson Circle,23,87
+BTP077 - Halasuru Gate Junction,1,6
+BTP077 - Halasuru Gate Junction,2,6
+BTP077 - Halasuru Gate Junction,3,4
+BTP077 - Halasuru Gate Junction,4,2
+BTP077 - Halasuru Gate Junction,5,4
+BTP077 - Halasuru Gate Junction,6,1
+BTP077 - Halasuru Gate Junction,7,1
+BTP077 - Halasuru Gate Junction,22,4
+BTP077 - Halasuru Gate Junction,23,2
+BTP078 - NR Square Junction,0,9
+BTP078 - NR Square Junction,1,21
+BTP078 - NR Square Junction,2,18
+BTP078 - NR Square Junction,3,51
+BTP078 - NR Square Junction,4,36
+BTP078 - NR Square Junction,5,31
+BTP078 - NR Square Junction,6,8
+BTP078 - NR Square Junction,7,4
+BTP078 - NR Square Junction,8,4
+BTP078 - NR Square Junction,17,1
+BTP078 - NR Square Junction,20,2
+BTP078 - NR Square Junction,21,2
+BTP078 - NR Square Junction,22,14
+BTP078 - NR Square Junction,23,43
+BTP079 - Town Hall Junction,0,11
+BTP079 - Town Hall Junction,1,6
+BTP079 - Town Hall Junction,2,11
+BTP079 - Town Hall Junction,3,25
+BTP079 - Town Hall Junction,4,19
+BTP079 - Town Hall Junction,5,25
+BTP079 - Town Hall Junction,6,23
+BTP079 - Town Hall Junction,7,10
+BTP079 - Town Hall Junction,8,1
+BTP079 - Town Hall Junction,20,2
+BTP079 - Town Hall Junction,21,3
+BTP079 - Town Hall Junction,22,9
+BTP079 - Town Hall Junction,23,17
+"BTP080 - NR Road, SP Road Junction",0,457
+"BTP080 - NR Road, SP Road Junction",1,302
+"BTP080 - NR Road, SP Road Junction",2,384
+"BTP080 - NR Road, SP Road Junction",3,351
+"BTP080 - NR Road, SP Road Junction",4,635
+"BTP080 - NR Road, SP Road Junction",5,547
+"BTP080 - NR Road, SP Road Junction",6,378
+"BTP080 - NR Road, SP Road Junction",7,90
+"BTP080 - NR Road, SP Road Junction",8,39
+"BTP080 - NR Road, SP Road Junction",9,1
+"BTP080 - NR Road, SP Road Junction",11,2
+"BTP080 - NR Road, SP Road Junction",18,5
+"BTP080 - NR Road, SP Road Junction",19,45
+"BTP080 - NR Road, SP Road Junction",20,63
+"BTP080 - NR Road, SP Road Junction",21,54
+"BTP080 - NR Road, SP Road Junction",22,71
+"BTP080 - NR Road, SP Road Junction",23,257
+BTP082 - KR Market Junction,0,827
+BTP082 - KR Market Junction,1,601
+BTP082 - KR Market Junction,2,807
+BTP082 - KR Market Junction,3,970
+BTP082 - KR Market Junction,4,1178
+BTP082 - KR Market Junction,5,1036
+BTP082 - KR Market Junction,6,553
+BTP082 - KR Market Junction,7,185
+BTP082 - KR Market Junction,8,56
+BTP082 - KR Market Junction,9,19
+BTP082 - KR Market Junction,10,1
+BTP082 - KR Market Junction,11,1
+BTP082 - KR Market Junction,12,8
+BTP082 - KR Market Junction,13,3
+BTP082 - KR Market Junction,14,4
+BTP082 - KR Market Junction,15,46
+BTP082 - KR Market Junction,16,289
+BTP082 - KR Market Junction,17,538
+BTP082 - KR Market Junction,18,611
+BTP082 - KR Market Junction,19,1788
+BTP082 - KR Market Junction,20,875
+BTP082 - KR Market Junction,21,343
+BTP082 - KR Market Junction,22,348
+BTP082 - KR Market Junction,23,451
+"BTP083 - AS Char Street, Mysore Road",0,158
+"BTP083 - AS Char Street, Mysore Road",1,145
+"BTP083 - AS Char Street, Mysore Road",2,267
+"BTP083 - AS Char Street, Mysore Road",3,231
+"BTP083 - AS Char Street, Mysore Road",4,170
+"BTP083 - AS Char Street, Mysore Road",5,246
+"BTP083 - AS Char Street, Mysore Road",6,175
+"BTP083 - AS Char Street, Mysore Road",7,38
+"BTP083 - AS Char Street, Mysore Road",8,18
+"BTP083 - AS Char Street, Mysore Road",9,1
+"BTP083 - AS Char Street, Mysore Road",16,21
+"BTP083 - AS Char Street, Mysore Road",17,27
+"BTP083 - AS Char Street, Mysore Road",18,220
+"BTP083 - AS Char Street, Mysore Road",19,421
+"BTP083 - AS Char Street, Mysore Road",20,107
+"BTP083 - AS Char Street, Mysore Road",21,218
+"BTP083 - AS Char Street, Mysore Road",22,170
+"BTP083 - AS Char Street, Mysore Road",23,145
+BTP085 - Briyand Circle,0,14
+BTP085 - Briyand Circle,1,23
+BTP085 - Briyand Circle,2,11
+BTP085 - Briyand Circle,3,14
+BTP085 - Briyand Circle,4,8
+BTP085 - Briyand Circle,5,11
+BTP085 - Briyand Circle,6,5
+BTP085 - Briyand Circle,7,5
+BTP085 - Briyand Circle,8,2
+BTP085 - Briyand Circle,18,4
+BTP085 - Briyand Circle,19,6
+BTP085 - Briyand Circle,20,16
+BTP085 - Briyand Circle,21,32
+BTP085 - Briyand Circle,22,7
+BTP085 - Briyand Circle,23,8
+"BTP089 - Police Quarters, Sultan Road",0,2
+"BTP089 - Police Quarters, Sultan Road",1,1
+"BTP089 - Police Quarters, Sultan Road",2,4
+"BTP089 - Police Quarters, Sultan Road",3,3
+"BTP089 - Police Quarters, Sultan Road",4,7
+"BTP089 - Police Quarters, Sultan Road",5,5
+"BTP089 - Police Quarters, Sultan Road",6,14
+"BTP089 - Police Quarters, Sultan Road",7,1
+"BTP089 - Police Quarters, Sultan Road",19,14
+"BTP089 - Police Quarters, Sultan Road",20,12
+"BTP089 - Police Quarters, Sultan Road",21,9
+"BTP089 - Police Quarters, Sultan Road",22,7
+"BTP089 - Police Quarters, Sultan Road",23,8
+BTP091 - Sirsi Circle,0,26
+BTP091 - Sirsi Circle,1,3
+BTP091 - Sirsi Circle,2,26
+BTP091 - Sirsi Circle,3,7
+BTP091 - Sirsi Circle,4,2
+BTP091 - Sirsi Circle,5,11
+BTP091 - Sirsi Circle,6,14
+BTP091 - Sirsi Circle,7,6
+BTP091 - Sirsi Circle,8,2
+BTP091 - Sirsi Circle,19,17
+BTP091 - Sirsi Circle,20,11
+BTP091 - Sirsi Circle,21,78
+BTP091 - Sirsi Circle,22,36
+BTP091 - Sirsi Circle,23,24
+BTP092 - Bangalore Builders Junction,0,7
+BTP092 - Bangalore Builders Junction,1,2
+BTP092 - Bangalore Builders Junction,2,10
+BTP092 - Bangalore Builders Junction,3,4
+BTP092 - Bangalore Builders Junction,4,2
+BTP092 - Bangalore Builders Junction,5,3
+BTP092 - Bangalore Builders Junction,6,6
+BTP092 - Bangalore Builders Junction,7,1
+BTP092 - Bangalore Builders Junction,8,1
+BTP092 - Bangalore Builders Junction,10,2
+BTP092 - Bangalore Builders Junction,11,1
+BTP092 - Bangalore Builders Junction,12,1
+BTP092 - Bangalore Builders Junction,19,19
+BTP092 - Bangalore Builders Junction,20,10
+BTP092 - Bangalore Builders Junction,21,22
+BTP092 - Bangalore Builders Junction,23,5
+"BTP093 - Toll Gate, Mysore Road",0,8
+"BTP093 - Toll Gate, Mysore Road",1,2
+"BTP093 - Toll Gate, Mysore Road",2,12
+"BTP093 - Toll Gate, Mysore Road",4,3
+"BTP093 - Toll Gate, Mysore Road",5,6
+"BTP093 - Toll Gate, Mysore Road",6,9
+"BTP093 - Toll Gate, Mysore Road",7,2
+"BTP093 - Toll Gate, Mysore Road",8,1
+"BTP093 - Toll Gate, Mysore Road",9,2
+"BTP093 - Toll Gate, Mysore Road",18,2
+"BTP093 - Toll Gate, Mysore Road",19,5
+"BTP093 - Toll Gate, Mysore Road",20,14
+"BTP093 - Toll Gate, Mysore Road",21,5
+"BTP093 - Toll Gate, Mysore Road",22,19
+"BTP094 - Sri Skanda Complex, Mysore Road",0,9
+"BTP094 - Sri Skanda Complex, Mysore Road",1,2
+"BTP094 - Sri Skanda Complex, Mysore Road",2,11
+"BTP094 - Sri Skanda Complex, Mysore Road",3,6
+"BTP094 - Sri Skanda Complex, Mysore Road",4,14
+"BTP094 - Sri Skanda Complex, Mysore Road",5,12
+"BTP094 - Sri Skanda Complex, Mysore Road",6,4
+"BTP094 - Sri Skanda Complex, Mysore Road",7,5
+"BTP094 - Sri Skanda Complex, Mysore Road",9,1
+"BTP094 - Sri Skanda Complex, Mysore Road",19,9
+"BTP094 - Sri Skanda Complex, Mysore Road",20,11
+"BTP094 - Sri Skanda Complex, Mysore Road",21,1
+"BTP094 - Sri Skanda Complex, Mysore Road",22,17
+"BTP094 - Sri Skanda Complex, Mysore Road",23,10
+"BTP095 - Satellite Bus Stand, Mysore Road",0,9
+"BTP095 - Satellite Bus Stand, Mysore Road",1,3
+"BTP095 - Satellite Bus Stand, Mysore Road",2,51
+"BTP095 - Satellite Bus Stand, Mysore Road",3,26
+"BTP095 - Satellite Bus Stand, Mysore Road",4,130
+"BTP095 - Satellite Bus Stand, Mysore Road",5,114
+"BTP095 - Satellite Bus Stand, Mysore Road",6,58
+"BTP095 - Satellite Bus Stand, Mysore Road",7,24
+"BTP095 - Satellite Bus Stand, Mysore Road",8,43
+"BTP095 - Satellite Bus Stand, Mysore Road",9,15
+"BTP095 - Satellite Bus Stand, Mysore Road",10,8
+"BTP095 - Satellite Bus Stand, Mysore Road",11,14
+"BTP095 - Satellite Bus Stand, Mysore Road",12,2
+"BTP095 - Satellite Bus Stand, Mysore Road",17,2
+"BTP095 - Satellite Bus Stand, Mysore Road",18,2
+"BTP095 - Satellite Bus Stand, Mysore Road",19,55
+"BTP095 - Satellite Bus Stand, Mysore Road",20,110
+"BTP095 - Satellite Bus Stand, Mysore Road",21,55
+"BTP095 - Satellite Bus Stand, Mysore Road",22,49
+"BTP095 - Satellite Bus Stand, Mysore Road",23,5
+BTP096 - Gali Anjaneya Temple,0,49
+BTP096 - Gali Anjaneya Temple,1,71
+BTP096 - Gali Anjaneya Temple,2,22
+BTP096 - Gali Anjaneya Temple,3,22
+BTP096 - Gali Anjaneya Temple,4,55
+BTP096 - Gali Anjaneya Temple,5,73
+BTP096 - Gali Anjaneya Temple,6,80
+BTP096 - Gali Anjaneya Temple,7,88
+BTP096 - Gali Anjaneya Temple,8,38
+BTP096 - Gali Anjaneya Temple,9,26
+BTP096 - Gali Anjaneya Temple,10,21
+BTP096 - Gali Anjaneya Temple,11,5
+BTP096 - Gali Anjaneya Temple,18,2
+BTP096 - Gali Anjaneya Temple,19,109
+BTP096 - Gali Anjaneya Temple,20,106
+BTP096 - Gali Anjaneya Temple,21,70
+BTP096 - Gali Anjaneya Temple,22,73
+BTP096 - Gali Anjaneya Temple,23,62
+BTP098 - Nayandahalli Junction,0,17
+BTP098 - Nayandahalli Junction,1,13
+BTP098 - Nayandahalli Junction,2,13
+BTP098 - Nayandahalli Junction,3,6
+BTP098 - Nayandahalli Junction,4,3
+BTP098 - Nayandahalli Junction,5,21
+BTP098 - Nayandahalli Junction,6,11
+BTP098 - Nayandahalli Junction,7,6
+BTP098 - Nayandahalli Junction,8,3
+BTP098 - Nayandahalli Junction,9,1
+BTP098 - Nayandahalli Junction,18,6
+BTP098 - Nayandahalli Junction,19,21
+BTP098 - Nayandahalli Junction,20,9
+BTP098 - Nayandahalli Junction,21,45
+BTP098 - Nayandahalli Junction,22,24
+BTP098 - Nayandahalli Junction,23,7
+"BTP099 - Cash Pharmacy, Residency Road",0,72
+"BTP099 - Cash Pharmacy, Residency Road",1,29
+"BTP099 - Cash Pharmacy, Residency Road",2,44
+"BTP099 - Cash Pharmacy, Residency Road",3,39
+"BTP099 - Cash Pharmacy, Residency Road",4,13
+"BTP099 - Cash Pharmacy, Residency Road",5,19
+"BTP099 - Cash Pharmacy, Residency Road",6,11
+"BTP099 - Cash Pharmacy, Residency Road",7,6
+"BTP099 - Cash Pharmacy, Residency Road",8,3
+"BTP099 - Cash Pharmacy, Residency Road",9,2
+"BTP099 - Cash Pharmacy, Residency Road",19,1
+"BTP099 - Cash Pharmacy, Residency Road",20,12
+"BTP099 - Cash Pharmacy, Residency Road",21,35
+"BTP099 - Cash Pharmacy, Residency Road",22,44
+"BTP099 - Cash Pharmacy, Residency Road",23,19
+BTP100 - Richmond Circle,0,25
+BTP100 - Richmond Circle,1,15
+BTP100 - Richmond Circle,2,7
+BTP100 - Richmond Circle,3,14
+BTP100 - Richmond Circle,4,16
+BTP100 - Richmond Circle,5,45
+BTP100 - Richmond Circle,6,7
+BTP100 - Richmond Circle,7,3
+BTP100 - Richmond Circle,8,3
+BTP100 - Richmond Circle,9,1
+BTP100 - Richmond Circle,19,7
+BTP100 - Richmond Circle,21,3
+BTP100 - Richmond Circle,22,111
+BTP100 - Richmond Circle,23,47
+"BTP101 - Blood Bank Circle, KH Road",0,12
+"BTP101 - Blood Bank Circle, KH Road",1,11
+"BTP101 - Blood Bank Circle, KH Road",2,4
+"BTP101 - Blood Bank Circle, KH Road",3,11
+"BTP101 - Blood Bank Circle, KH Road",4,1
+"BTP101 - Blood Bank Circle, KH Road",5,2
+"BTP101 - Blood Bank Circle, KH Road",6,1
+"BTP101 - Blood Bank Circle, KH Road",20,2
+"BTP101 - Blood Bank Circle, KH Road",21,27
+"BTP101 - Blood Bank Circle, KH Road",22,303
+"BTP101 - Blood Bank Circle, KH Road",23,36
+"BTP102 - BMTC Junction, KH Road",0,8
+"BTP102 - BMTC Junction, KH Road",1,12
+"BTP102 - BMTC Junction, KH Road",2,24
+"BTP102 - BMTC Junction, KH Road",3,33
+"BTP102 - BMTC Junction, KH Road",4,36
+"BTP102 - BMTC Junction, KH Road",5,24
+"BTP102 - BMTC Junction, KH Road",6,13
+"BTP102 - BMTC Junction, KH Road",7,2
+"BTP102 - BMTC Junction, KH Road",8,2
+"BTP102 - BMTC Junction, KH Road",21,5
+"BTP102 - BMTC Junction, KH Road",22,4
+"BTP102 - BMTC Junction, KH Road",23,12
+BTP103 - Shanti Nagar TTMC,0,23
+BTP103 - Shanti Nagar TTMC,1,9
+BTP103 - Shanti Nagar TTMC,2,13
+BTP103 - Shanti Nagar TTMC,3,13
+BTP103 - Shanti Nagar TTMC,4,22
+BTP103 - Shanti Nagar TTMC,5,18
+BTP103 - Shanti Nagar TTMC,6,9
+BTP103 - Shanti Nagar TTMC,7,1
+BTP103 - Shanti Nagar TTMC,21,4
+BTP103 - Shanti Nagar TTMC,22,18
+BTP103 - Shanti Nagar TTMC,23,14
+BTP104 - Medical College Circle,0,83
+BTP104 - Medical College Circle,1,45
+BTP104 - Medical College Circle,2,123
+BTP104 - Medical College Circle,3,102
+BTP104 - Medical College Circle,4,133
+BTP104 - Medical College Circle,5,119
+BTP104 - Medical College Circle,6,203
+BTP104 - Medical College Circle,7,137
+BTP104 - Medical College Circle,8,158
+BTP104 - Medical College Circle,9,91
+BTP104 - Medical College Circle,10,4
+BTP104 - Medical College Circle,11,1
+BTP104 - Medical College Circle,16,1
+BTP104 - Medical College Circle,19,7
+BTP104 - Medical College Circle,20,25
+BTP104 - Medical College Circle,21,46
+BTP104 - Medical College Circle,22,108
+BTP104 - Medical College Circle,23,122
+BTP105 - Shivasankara Circle,0,7
+BTP105 - Shivasankara Circle,1,9
+BTP105 - Shivasankara Circle,2,23
+BTP105 - Shivasankara Circle,3,10
+BTP105 - Shivasankara Circle,4,4
+BTP105 - Shivasankara Circle,5,2
+BTP105 - Shivasankara Circle,6,25
+BTP105 - Shivasankara Circle,7,3
+BTP105 - Shivasankara Circle,21,73
+BTP105 - Shivasankara Circle,22,20
+BTP105 - Shivasankara Circle,23,10
+BTP106 - VV Puram College,0,10
+BTP106 - VV Puram College,1,6
+BTP106 - VV Puram College,2,7
+BTP106 - VV Puram College,3,5
+BTP106 - VV Puram College,4,2
+BTP106 - VV Puram College,5,4
+BTP106 - VV Puram College,6,19
+BTP106 - VV Puram College,7,14
+BTP106 - VV Puram College,8,27
+BTP106 - VV Puram College,20,4
+BTP106 - VV Puram College,21,33
+BTP106 - VV Puram College,22,12
+BTP106 - VV Puram College,23,16
+BTP107 - National College Junction,0,1
+BTP107 - National College Junction,1,4
+BTP107 - National College Junction,2,6
+BTP107 - National College Junction,3,3
+BTP107 - National College Junction,4,1
+BTP107 - National College Junction,5,8
+BTP107 - National College Junction,7,2
+BTP107 - National College Junction,20,1
+BTP107 - National College Junction,21,21
+BTP107 - National College Junction,22,14
+BTP107 - National College Junction,23,12
+BTP108 - Tagore Park Junction,0,177
+BTP108 - Tagore Park Junction,1,104
+BTP108 - Tagore Park Junction,2,69
+BTP108 - Tagore Park Junction,3,102
+BTP108 - Tagore Park Junction,4,161
+BTP108 - Tagore Park Junction,5,259
+BTP108 - Tagore Park Junction,6,157
+BTP108 - Tagore Park Junction,7,132
+BTP108 - Tagore Park Junction,8,100
+BTP108 - Tagore Park Junction,9,20
+BTP108 - Tagore Park Junction,10,2
+BTP108 - Tagore Park Junction,20,58
+BTP108 - Tagore Park Junction,21,168
+BTP108 - Tagore Park Junction,22,142
+BTP108 - Tagore Park Junction,23,150
+BTP109 - Dewan Madhava Rao Junction,0,46
+BTP109 - Dewan Madhava Rao Junction,1,7
+BTP109 - Dewan Madhava Rao Junction,2,7
+BTP109 - Dewan Madhava Rao Junction,3,37
+BTP109 - Dewan Madhava Rao Junction,4,41
+BTP109 - Dewan Madhava Rao Junction,5,25
+BTP109 - Dewan Madhava Rao Junction,6,14
+BTP109 - Dewan Madhava Rao Junction,7,6
+BTP109 - Dewan Madhava Rao Junction,8,8
+BTP109 - Dewan Madhava Rao Junction,21,21
+BTP109 - Dewan Madhava Rao Junction,22,50
+BTP109 - Dewan Madhava Rao Junction,23,47
+"BTP110 - Bharathi Nursing Home, Basavanagudi",5,1
+"BTP110 - Bharathi Nursing Home, Basavanagudi",6,1
+"BTP110 - Bharathi Nursing Home, Basavanagudi",22,3
+"BTP110 - Bharathi Nursing Home, Basavanagudi",23,2
+"BTP112 - 14th Cross, KR Road",0,8
+"BTP112 - 14th Cross, KR Road",4,1
+"BTP112 - 14th Cross, KR Road",5,1
+"BTP113 - 27th Cross, Pai Vista, KR Road",0,7
+"BTP113 - 27th Cross, Pai Vista, KR Road",1,1
+"BTP113 - 27th Cross, Pai Vista, KR Road",2,5
+"BTP113 - 27th Cross, Pai Vista, KR Road",4,14
+"BTP113 - 27th Cross, Pai Vista, KR Road",5,16
+"BTP113 - 27th Cross, Pai Vista, KR Road",6,15
+"BTP113 - 27th Cross, Pai Vista, KR Road",7,7
+"BTP113 - 27th Cross, Pai Vista, KR Road",10,1
+"BTP113 - 27th Cross, Pai Vista, KR Road",20,6
+"BTP113 - 27th Cross, Pai Vista, KR Road",21,16
+"BTP113 - 27th Cross, Pai Vista, KR Road",22,24
+"BTP113 - 27th Cross, Pai Vista, KR Road",23,16
+"BTP114 - KR Road Junction, Near JSS",0,4
+"BTP114 - KR Road Junction, Near JSS",1,3
+"BTP114 - KR Road Junction, Near JSS",2,4
+"BTP114 - KR Road Junction, Near JSS",4,1
+"BTP114 - KR Road Junction, Near JSS",5,31
+"BTP114 - KR Road Junction, Near JSS",6,4
+"BTP114 - KR Road Junction, Near JSS",7,2
+"BTP114 - KR Road Junction, Near JSS",8,3
+"BTP114 - KR Road Junction, Near JSS",20,6
+"BTP114 - KR Road Junction, Near JSS",21,5
+"BTP114 - KR Road Junction, Near JSS",23,1
+"BTP115 - Sahasra Hospital, Jayanagar",0,21
+"BTP115 - Sahasra Hospital, Jayanagar",1,8
+"BTP115 - Sahasra Hospital, Jayanagar",2,13
+"BTP115 - Sahasra Hospital, Jayanagar",3,7
+"BTP115 - Sahasra Hospital, Jayanagar",4,28
+"BTP115 - Sahasra Hospital, Jayanagar",5,58
+"BTP115 - Sahasra Hospital, Jayanagar",6,42
+"BTP115 - Sahasra Hospital, Jayanagar",7,16
+"BTP115 - Sahasra Hospital, Jayanagar",8,1
+"BTP115 - Sahasra Hospital, Jayanagar",10,1
+"BTP115 - Sahasra Hospital, Jayanagar",19,1
+"BTP115 - Sahasra Hospital, Jayanagar",20,14
+"BTP115 - Sahasra Hospital, Jayanagar",21,74
+"BTP115 - Sahasra Hospital, Jayanagar",22,60
+"BTP115 - Sahasra Hospital, Jayanagar",23,18
+"BTP117 - 9th Cross, Kanakapura Road",0,10
+"BTP117 - 9th Cross, Kanakapura Road",1,6
+"BTP117 - 9th Cross, Kanakapura Road",2,3
+"BTP117 - 9th Cross, Kanakapura Road",5,3
+"BTP117 - 9th Cross, Kanakapura Road",6,14
+"BTP117 - 9th Cross, Kanakapura Road",7,9
+"BTP117 - 9th Cross, Kanakapura Road",8,1
+"BTP117 - 9th Cross, Kanakapura Road",18,32
+"BTP117 - 9th Cross, Kanakapura Road",19,9
+"BTP117 - 9th Cross, Kanakapura Road",20,45
+"BTP117 - 9th Cross, Kanakapura Road",21,148
+"BTP117 - 9th Cross, Kanakapura Road",22,19
+"BTP117 - 9th Cross, Kanakapura Road",23,8
+BTP118 - Basappa Circle,0,20
+BTP118 - Basappa Circle,1,25
+BTP118 - Basappa Circle,2,24
+BTP118 - Basappa Circle,3,33
+BTP118 - Basappa Circle,4,92
+BTP118 - Basappa Circle,5,84
+BTP118 - Basappa Circle,6,82
+BTP118 - Basappa Circle,7,69
+BTP118 - Basappa Circle,8,11
+BTP118 - Basappa Circle,9,9
+BTP118 - Basappa Circle,19,6
+BTP118 - Basappa Circle,20,19
+BTP118 - Basappa Circle,21,30
+BTP118 - Basappa Circle,22,68
+BTP118 - Basappa Circle,23,81
+BTP119 - Minerva Circle,0,17
+BTP119 - Minerva Circle,1,21
+BTP119 - Minerva Circle,2,23
+BTP119 - Minerva Circle,3,24
+BTP119 - Minerva Circle,4,22
+BTP119 - Minerva Circle,5,15
+BTP119 - Minerva Circle,6,16
+BTP119 - Minerva Circle,7,17
+BTP119 - Minerva Circle,9,2
+BTP119 - Minerva Circle,19,1
+BTP119 - Minerva Circle,20,3
+BTP119 - Minerva Circle,21,13
+BTP119 - Minerva Circle,22,8
+BTP119 - Minerva Circle,23,17
+BTP120 - Lalbagh Main Gate Junction,0,2
+BTP120 - Lalbagh Main Gate Junction,1,3
+BTP120 - Lalbagh Main Gate Junction,2,24
+BTP120 - Lalbagh Main Gate Junction,3,21
+BTP120 - Lalbagh Main Gate Junction,4,44
+BTP120 - Lalbagh Main Gate Junction,5,46
+BTP120 - Lalbagh Main Gate Junction,6,3
+BTP120 - Lalbagh Main Gate Junction,7,1
+BTP120 - Lalbagh Main Gate Junction,19,13
+BTP120 - Lalbagh Main Gate Junction,20,17
+BTP120 - Lalbagh Main Gate Junction,21,16
+BTP120 - Lalbagh Main Gate Junction,22,46
+BTP120 - Lalbagh Main Gate Junction,23,8
+BTP121 - KH Circle,0,9
+BTP121 - KH Circle,1,18
+BTP121 - KH Circle,2,18
+BTP121 - KH Circle,3,13
+BTP121 - KH Circle,4,9
+BTP121 - KH Circle,5,6
+BTP121 - KH Circle,6,2
+BTP121 - KH Circle,7,1
+BTP121 - KH Circle,8,4
+BTP121 - KH Circle,19,3
+BTP121 - KH Circle,20,8
+BTP121 - KH Circle,21,8
+BTP121 - KH Circle,22,2
+BTP121 - KH Circle,23,6
+BTP122 - Siddapura Junction,0,2
+BTP122 - Siddapura Junction,1,6
+BTP122 - Siddapura Junction,2,33
+BTP122 - Siddapura Junction,3,6
+BTP122 - Siddapura Junction,4,13
+BTP122 - Siddapura Junction,5,23
+BTP122 - Siddapura Junction,6,10
+BTP122 - Siddapura Junction,7,3
+BTP122 - Siddapura Junction,8,2
+BTP122 - Siddapura Junction,20,9
+BTP122 - Siddapura Junction,21,24
+BTP122 - Siddapura Junction,22,7
+BTP122 - Siddapura Junction,23,8
+"BTP123 - 10th Cross, Wilson Garden",0,11
+"BTP123 - 10th Cross, Wilson Garden",1,3
+"BTP123 - 10th Cross, Wilson Garden",2,55
+"BTP123 - 10th Cross, Wilson Garden",3,82
+"BTP123 - 10th Cross, Wilson Garden",4,40
+"BTP123 - 10th Cross, Wilson Garden",5,63
+"BTP123 - 10th Cross, Wilson Garden",6,75
+"BTP123 - 10th Cross, Wilson Garden",7,34
+"BTP123 - 10th Cross, Wilson Garden",8,11
+"BTP123 - 10th Cross, Wilson Garden",9,11
+"BTP123 - 10th Cross, Wilson Garden",10,2
+"BTP123 - 10th Cross, Wilson Garden",11,5
+"BTP123 - 10th Cross, Wilson Garden",19,4
+"BTP123 - 10th Cross, Wilson Garden",20,19
+"BTP123 - 10th Cross, Wilson Garden",21,45
+"BTP123 - 10th Cross, Wilson Garden",22,32
+"BTP123 - 10th Cross, Wilson Garden",23,43
+BTP126 - Dairy Circle,0,63
+BTP126 - Dairy Circle,1,70
+BTP126 - Dairy Circle,2,35
+BTP126 - Dairy Circle,3,11
+BTP126 - Dairy Circle,4,11
+BTP126 - Dairy Circle,5,4
+BTP126 - Dairy Circle,6,5
+BTP126 - Dairy Circle,7,9
+BTP126 - Dairy Circle,8,8
+BTP126 - Dairy Circle,19,3
+BTP126 - Dairy Circle,20,4
+BTP126 - Dairy Circle,21,29
+BTP126 - Dairy Circle,22,52
+BTP126 - Dairy Circle,23,30
+"BTP127 - Sagar Hospital, Jayanagar",0,1
+"BTP127 - Sagar Hospital, Jayanagar",1,2
+"BTP127 - Sagar Hospital, Jayanagar",2,10
+"BTP127 - Sagar Hospital, Jayanagar",3,1
+"BTP127 - Sagar Hospital, Jayanagar",4,9
+"BTP127 - Sagar Hospital, Jayanagar",5,7
+"BTP127 - Sagar Hospital, Jayanagar",6,5
+"BTP127 - Sagar Hospital, Jayanagar",19,4
+"BTP127 - Sagar Hospital, Jayanagar",20,7
+"BTP127 - Sagar Hospital, Jayanagar",21,12
+"BTP127 - Sagar Hospital, Jayanagar",22,24
+"BTP127 - Sagar Hospital, Jayanagar",23,1
+BTP128 - Gorappanapalya Junction,0,2
+BTP128 - Gorappanapalya Junction,2,3
+BTP128 - Gorappanapalya Junction,3,1
+BTP128 - Gorappanapalya Junction,4,1
+BTP128 - Gorappanapalya Junction,5,4
+BTP128 - Gorappanapalya Junction,6,21
+BTP128 - Gorappanapalya Junction,7,1
+BTP128 - Gorappanapalya Junction,8,1
+BTP128 - Gorappanapalya Junction,9,2
+BTP128 - Gorappanapalya Junction,20,6
+BTP128 - Gorappanapalya Junction,21,7
+BTP128 - Gorappanapalya Junction,22,6
+BTP130 - GD Mara Junction,0,132
+BTP130 - GD Mara Junction,1,8
+BTP130 - GD Mara Junction,2,40
+BTP130 - GD Mara Junction,3,90
+BTP130 - GD Mara Junction,4,61
+BTP130 - GD Mara Junction,5,112
+BTP130 - GD Mara Junction,6,91
+BTP130 - GD Mara Junction,7,20
+BTP130 - GD Mara Junction,8,3
+BTP130 - GD Mara Junction,20,2
+BTP130 - GD Mara Junction,21,3
+BTP130 - GD Mara Junction,22,41
+BTP130 - GD Mara Junction,23,28
+BTP132 - Anepalya Junction,0,1
+BTP132 - Anepalya Junction,1,2
+BTP132 - Anepalya Junction,2,3
+BTP132 - Anepalya Junction,3,2
+BTP132 - Anepalya Junction,4,26
+BTP132 - Anepalya Junction,5,15
+BTP132 - Anepalya Junction,6,21
+BTP132 - Anepalya Junction,7,17
+BTP132 - Anepalya Junction,8,5
+BTP132 - Anepalya Junction,19,7
+BTP132 - Anepalya Junction,20,5
+BTP132 - Anepalya Junction,21,14
+BTP132 - Anepalya Junction,22,30
+BTP132 - Anepalya Junction,23,10
+BTP133 - Adugodi Junction,0,1
+BTP133 - Adugodi Junction,1,11
+BTP133 - Adugodi Junction,2,11
+BTP133 - Adugodi Junction,3,4
+BTP133 - Adugodi Junction,4,4
+BTP133 - Adugodi Junction,5,3
+BTP133 - Adugodi Junction,9,1
+BTP133 - Adugodi Junction,10,1
+BTP133 - Adugodi Junction,19,2
+BTP133 - Adugodi Junction,20,4
+BTP133 - Adugodi Junction,21,14
+BTP133 - Adugodi Junction,22,15
+BTP133 - Adugodi Junction,23,2
+BTP134 - Mico Bande,0,7
+BTP134 - Mico Bande,1,8
+BTP134 - Mico Bande,4,1
+BTP134 - Mico Bande,5,6
+BTP134 - Mico Bande,6,9
+BTP134 - Mico Bande,7,1
+BTP134 - Mico Bande,8,3
+BTP134 - Mico Bande,9,1
+BTP134 - Mico Bande,19,3
+BTP134 - Mico Bande,21,4
+BTP134 - Mico Bande,22,5
+BTP134 - Mico Bande,23,1
+BTP135 - UCO Bank Junction,0,27
+BTP135 - UCO Bank Junction,1,78
+BTP135 - UCO Bank Junction,2,110
+BTP135 - UCO Bank Junction,3,102
+BTP135 - UCO Bank Junction,4,100
+BTP135 - UCO Bank Junction,5,91
+BTP135 - UCO Bank Junction,6,155
+BTP135 - UCO Bank Junction,7,81
+BTP135 - UCO Bank Junction,8,59
+BTP135 - UCO Bank Junction,9,58
+BTP135 - UCO Bank Junction,10,24
+BTP135 - UCO Bank Junction,11,52
+BTP135 - UCO Bank Junction,12,40
+BTP135 - UCO Bank Junction,13,17
+BTP135 - UCO Bank Junction,14,2
+BTP135 - UCO Bank Junction,18,1
+BTP135 - UCO Bank Junction,19,12
+BTP135 - UCO Bank Junction,20,8
+BTP135 - UCO Bank Junction,21,19
+BTP135 - UCO Bank Junction,22,13
+BTP135 - UCO Bank Junction,23,63
+BTP136 - Hosur-Tavarkere Road Junction,0,30
+BTP136 - Hosur-Tavarkere Road Junction,1,23
+BTP136 - Hosur-Tavarkere Road Junction,2,18
+BTP136 - Hosur-Tavarkere Road Junction,3,6
+BTP136 - Hosur-Tavarkere Road Junction,4,11
+BTP136 - Hosur-Tavarkere Road Junction,5,35
+BTP136 - Hosur-Tavarkere Road Junction,6,27
+BTP136 - Hosur-Tavarkere Road Junction,7,39
+BTP136 - Hosur-Tavarkere Road Junction,8,17
+BTP136 - Hosur-Tavarkere Road Junction,19,2
+BTP136 - Hosur-Tavarkere Road Junction,20,44
+BTP136 - Hosur-Tavarkere Road Junction,21,80
+BTP136 - Hosur-Tavarkere Road Junction,22,24
+BTP136 - Hosur-Tavarkere Road Junction,23,4
+BTP137 - Madiwala Traffic PS Junction,0,14
+BTP137 - Madiwala Traffic PS Junction,1,7
+BTP137 - Madiwala Traffic PS Junction,2,25
+BTP137 - Madiwala Traffic PS Junction,3,24
+BTP137 - Madiwala Traffic PS Junction,4,82
+BTP137 - Madiwala Traffic PS Junction,5,43
+BTP137 - Madiwala Traffic PS Junction,6,16
+BTP137 - Madiwala Traffic PS Junction,7,25
+BTP137 - Madiwala Traffic PS Junction,8,28
+BTP137 - Madiwala Traffic PS Junction,9,10
+BTP137 - Madiwala Traffic PS Junction,10,4
+BTP137 - Madiwala Traffic PS Junction,11,5
+BTP137 - Madiwala Traffic PS Junction,12,4
+BTP137 - Madiwala Traffic PS Junction,13,1
+BTP137 - Madiwala Traffic PS Junction,15,1
+BTP137 - Madiwala Traffic PS Junction,18,14
+BTP137 - Madiwala Traffic PS Junction,19,152
+BTP137 - Madiwala Traffic PS Junction,20,24
+BTP137 - Madiwala Traffic PS Junction,21,29
+BTP137 - Madiwala Traffic PS Junction,22,32
+BTP137 - Madiwala Traffic PS Junction,23,56
+BTP138 - Sarjapur Road Check Post,1,2
+BTP138 - Sarjapur Road Check Post,2,6
+BTP138 - Sarjapur Road Check Post,3,7
+BTP138 - Sarjapur Road Check Post,4,3
+BTP138 - Sarjapur Road Check Post,5,10
+BTP138 - Sarjapur Road Check Post,6,7
+BTP138 - Sarjapur Road Check Post,7,4
+BTP138 - Sarjapur Road Check Post,8,6
+BTP138 - Sarjapur Road Check Post,9,1
+BTP138 - Sarjapur Road Check Post,18,3
+BTP138 - Sarjapur Road Check Post,19,4
+BTP138 - Sarjapur Road Check Post,20,5
+BTP138 - Sarjapur Road Check Post,21,3
+BTP138 - Sarjapur Road Check Post,22,12
+BTP138 - Sarjapur Road Check Post,23,2
+BTP140 - Madiwala Check Post,0,18
+BTP140 - Madiwala Check Post,1,4
+BTP140 - Madiwala Check Post,2,3
+BTP140 - Madiwala Check Post,3,3
+BTP140 - Madiwala Check Post,4,40
+BTP140 - Madiwala Check Post,5,50
+BTP140 - Madiwala Check Post,6,48
+BTP140 - Madiwala Check Post,7,43
+BTP140 - Madiwala Check Post,8,16
+BTP140 - Madiwala Check Post,9,7
+BTP140 - Madiwala Check Post,10,6
+BTP140 - Madiwala Check Post,11,10
+BTP140 - Madiwala Check Post,12,8
+BTP140 - Madiwala Check Post,13,1
+BTP140 - Madiwala Check Post,19,1
+BTP140 - Madiwala Check Post,20,44
+BTP140 - Madiwala Check Post,21,28
+BTP140 - Madiwala Check Post,22,27
+BTP140 - Madiwala Check Post,23,11
+BTP141 - Palmgroove Junction,0,4
+BTP141 - Palmgroove Junction,1,5
+BTP141 - Palmgroove Junction,3,7
+BTP141 - Palmgroove Junction,4,3
+BTP141 - Palmgroove Junction,5,1
+BTP141 - Palmgroove Junction,6,4
+BTP141 - Palmgroove Junction,7,1
+BTP141 - Palmgroove Junction,8,1
+BTP141 - Palmgroove Junction,19,1
+BTP141 - Palmgroove Junction,22,5
+BTP141 - Palmgroove Junction,23,18
+BTP142 - Lower Agram Road Junction,1,1
+BTP142 - Lower Agram Road Junction,7,4
+BTP142 - Lower Agram Road Junction,8,5
+BTP142 - Lower Agram Road Junction,21,23
+BTP143 - ASC Junction,1,1
+BTP143 - ASC Junction,2,2
+BTP143 - ASC Junction,5,1
+BTP143 - ASC Junction,18,12
+BTP143 - ASC Junction,19,3
+BTP143 - ASC Junction,21,2
+BTP143 - ASC Junction,22,2
+BTP143 - ASC Junction,23,1
+BTP144 - Commando Hospital Junction,4,1
+BTP144 - Commando Hospital Junction,22,5
+"BTP145 - Sri Hatti Maramma Circle, Domluru",0,9
+"BTP145 - Sri Hatti Maramma Circle, Domluru",1,14
+"BTP145 - Sri Hatti Maramma Circle, Domluru",2,7
+"BTP145 - Sri Hatti Maramma Circle, Domluru",3,15
+"BTP145 - Sri Hatti Maramma Circle, Domluru",4,16
+"BTP145 - Sri Hatti Maramma Circle, Domluru",5,24
+"BTP145 - Sri Hatti Maramma Circle, Domluru",6,12
+"BTP145 - Sri Hatti Maramma Circle, Domluru",7,4
+"BTP145 - Sri Hatti Maramma Circle, Domluru",8,6
+"BTP145 - Sri Hatti Maramma Circle, Domluru",18,2
+"BTP145 - Sri Hatti Maramma Circle, Domluru",19,1
+"BTP145 - Sri Hatti Maramma Circle, Domluru",20,1
+"BTP145 - Sri Hatti Maramma Circle, Domluru",21,8
+"BTP145 - Sri Hatti Maramma Circle, Domluru",22,24
+"BTP145 - Sri Hatti Maramma Circle, Domluru",23,32
+BTP146 - Domlur Water Tank,0,4
+BTP146 - Domlur Water Tank,1,7
+BTP146 - Domlur Water Tank,2,23
+BTP146 - Domlur Water Tank,3,11
+BTP146 - Domlur Water Tank,4,18
+BTP146 - Domlur Water Tank,5,19
+BTP146 - Domlur Water Tank,6,16
+BTP146 - Domlur Water Tank,7,1
+BTP146 - Domlur Water Tank,8,1
+BTP146 - Domlur Water Tank,20,8
+BTP146 - Domlur Water Tank,21,3
+BTP146 - Domlur Water Tank,22,11
+BTP146 - Domlur Water Tank,23,24
+"BTP148 - 17th Main, Doopanahalli Bus Stop",0,52
+"BTP148 - 17th Main, Doopanahalli Bus Stop",1,38
+"BTP148 - 17th Main, Doopanahalli Bus Stop",2,74
+"BTP148 - 17th Main, Doopanahalli Bus Stop",3,82
+"BTP148 - 17th Main, Doopanahalli Bus Stop",4,72
+"BTP148 - 17th Main, Doopanahalli Bus Stop",5,62
+"BTP148 - 17th Main, Doopanahalli Bus Stop",6,49
+"BTP148 - 17th Main, Doopanahalli Bus Stop",7,24
+"BTP148 - 17th Main, Doopanahalli Bus Stop",8,63
+"BTP148 - 17th Main, Doopanahalli Bus Stop",9,66
+"BTP148 - 17th Main, Doopanahalli Bus Stop",10,1
+"BTP148 - 17th Main, Doopanahalli Bus Stop",11,9
+"BTP148 - 17th Main, Doopanahalli Bus Stop",19,9
+"BTP148 - 17th Main, Doopanahalli Bus Stop",20,10
+"BTP148 - 17th Main, Doopanahalli Bus Stop",21,20
+"BTP148 - 17th Main, Doopanahalli Bus Stop",22,54
+"BTP148 - 17th Main, Doopanahalli Bus Stop",23,60
+BTP154 - Itmadu Junction,1,1
+BTP154 - Itmadu Junction,5,3
+BTP154 - Itmadu Junction,6,3
+BTP154 - Itmadu Junction,21,3
+BTP154 - Itmadu Junction,23,2
+BTP155 - Katriguppe Junction,0,32
+BTP155 - Katriguppe Junction,1,1
+BTP155 - Katriguppe Junction,2,24
+BTP155 - Katriguppe Junction,4,69
+BTP155 - Katriguppe Junction,5,58
+BTP155 - Katriguppe Junction,6,53
+BTP155 - Katriguppe Junction,7,11
+BTP155 - Katriguppe Junction,19,1
+BTP155 - Katriguppe Junction,20,11
+BTP155 - Katriguppe Junction,21,22
+BTP155 - Katriguppe Junction,22,40
+BTP155 - Katriguppe Junction,23,17
+BTP156 - Kamakya Junction,0,2
+BTP156 - Kamakya Junction,4,5
+BTP156 - Kamakya Junction,5,1
+BTP156 - Kamakya Junction,6,1
+BTP156 - Kamakya Junction,21,1
+BTP156 - Kamakya Junction,22,2
+BTP156 - Kamakya Junction,23,1
+BTP157 - Kadirenahalli Cross,0,1
+BTP157 - Kadirenahalli Cross,2,1
+BTP157 - Kadirenahalli Cross,3,1
+BTP157 - Kadirenahalli Cross,4,3
+BTP157 - Kadirenahalli Cross,5,2
+BTP157 - Kadirenahalli Cross,7,2
+BTP157 - Kadirenahalli Cross,20,2
+BTP157 - Kadirenahalli Cross,21,3
+BTP157 - Kadirenahalli Cross,23,1
+BTP158 - Devegowda Petrol Bunk,0,2
+BTP158 - Devegowda Petrol Bunk,1,2
+BTP158 - Devegowda Petrol Bunk,2,1
+BTP158 - Devegowda Petrol Bunk,5,11
+BTP158 - Devegowda Petrol Bunk,6,3
+BTP158 - Devegowda Petrol Bunk,7,9
+BTP158 - Devegowda Petrol Bunk,8,3
+BTP158 - Devegowda Petrol Bunk,10,1
+BTP158 - Devegowda Petrol Bunk,19,1
+BTP158 - Devegowda Petrol Bunk,21,2
+BTP158 - Devegowda Petrol Bunk,22,8
+BTP158 - Devegowda Petrol Bunk,23,2
+"BTP159 - JP Nagar Metro, ORR",0,8
+"BTP159 - JP Nagar Metro, ORR",1,8
+"BTP159 - JP Nagar Metro, ORR",2,4
+"BTP159 - JP Nagar Metro, ORR",3,1
+"BTP159 - JP Nagar Metro, ORR",4,4
+"BTP159 - JP Nagar Metro, ORR",5,9
+"BTP159 - JP Nagar Metro, ORR",6,13
+"BTP159 - JP Nagar Metro, ORR",7,6
+"BTP159 - JP Nagar Metro, ORR",8,3
+"BTP159 - JP Nagar Metro, ORR",19,1
+"BTP159 - JP Nagar Metro, ORR",20,3
+"BTP159 - JP Nagar Metro, ORR",21,19
+"BTP159 - JP Nagar Metro, ORR",22,10
+"BTP159 - JP Nagar Metro, ORR",23,12
+"BTP161 - 15th Cross, 35th Main, JP Nagar",1,2
+"BTP161 - 15th Cross, 35th Main, JP Nagar",4,2
+"BTP161 - 15th Cross, 35th Main, JP Nagar",5,1
+"BTP161 - 15th Cross, 35th Main, JP Nagar",6,3
+"BTP161 - 15th Cross, 35th Main, JP Nagar",12,2
+"BTP161 - 15th Cross, 35th Main, JP Nagar",20,1
+"BTP161 - 15th Cross, 35th Main, JP Nagar",21,1
+"BTP161 - 15th Cross, 35th Main, JP Nagar",22,8
+"BTP161 - 15th Cross, 35th Main, JP Nagar",23,3
+"BTP163 - 16th Main Road, BTM Layout",0,51
+"BTP163 - 16th Main Road, BTM Layout",1,17
+"BTP163 - 16th Main Road, BTM Layout",2,2
+"BTP163 - 16th Main Road, BTM Layout",4,25
+"BTP163 - 16th Main Road, BTM Layout",5,58
+"BTP163 - 16th Main Road, BTM Layout",6,80
+"BTP163 - 16th Main Road, BTM Layout",7,59
+"BTP163 - 16th Main Road, BTM Layout",8,35
+"BTP163 - 16th Main Road, BTM Layout",20,3
+"BTP163 - 16th Main Road, BTM Layout",21,5
+"BTP163 - 16th Main Road, BTM Layout",22,11
+"BTP163 - 16th Main Road, BTM Layout",23,18
+"BTP164 - 29th Main Road, BTM Layout",3,2
+"BTP164 - 29th Main Road, BTM Layout",5,9
+"BTP164 - 29th Main Road, BTM Layout",6,10
+"BTP164 - 29th Main Road, BTM Layout",7,1
+"BTP164 - 29th Main Road, BTM Layout",10,1
+"BTP164 - 29th Main Road, BTM Layout",21,8
+"BTP164 - 29th Main Road, BTM Layout",22,11
+BTP166 - Coffee Board Junction,0,29
+BTP166 - Coffee Board Junction,1,31
+BTP166 - Coffee Board Junction,2,17
+BTP166 - Coffee Board Junction,3,5
+BTP166 - Coffee Board Junction,4,9
+BTP166 - Coffee Board Junction,5,4
+BTP166 - Coffee Board Junction,6,1
+BTP166 - Coffee Board Junction,7,1
+BTP166 - Coffee Board Junction,8,1
+BTP166 - Coffee Board Junction,20,1
+BTP166 - Coffee Board Junction,21,1
+BTP166 - Coffee Board Junction,22,11
+BTP166 - Coffee Board Junction,23,10
+BTP167 - JC Road Junction,0,25
+BTP167 - JC Road Junction,1,32
+BTP167 - JC Road Junction,2,88
+BTP167 - JC Road Junction,3,26
+BTP167 - JC Road Junction,4,29
+BTP167 - JC Road Junction,5,21
+BTP167 - JC Road Junction,6,15
+BTP167 - JC Road Junction,7,7
+BTP167 - JC Road Junction,9,1
+BTP167 - JC Road Junction,19,15
+BTP167 - JC Road Junction,20,53
+BTP167 - JC Road Junction,21,39
+BTP167 - JC Road Junction,22,13
+BTP167 - JC Road Junction,23,8
+"BTP168 - MSR Building, JC Road",0,17
+"BTP168 - MSR Building, JC Road",1,11
+"BTP168 - MSR Building, JC Road",2,12
+"BTP168 - MSR Building, JC Road",3,3
+"BTP168 - MSR Building, JC Road",4,6
+"BTP168 - MSR Building, JC Road",5,5
+"BTP168 - MSR Building, JC Road",6,18
+"BTP168 - MSR Building, JC Road",7,5
+"BTP168 - MSR Building, JC Road",8,2
+"BTP168 - MSR Building, JC Road",19,20
+"BTP168 - MSR Building, JC Road",20,13
+"BTP168 - MSR Building, JC Road",21,7
+"BTP168 - MSR Building, JC Road",22,4
+"BTP168 - MSR Building, JC Road",23,9
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",0,35
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",1,11
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",2,10
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",3,28
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",4,80
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",5,35
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",6,38
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",7,15
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",8,3
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",9,10
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",19,35
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",20,31
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",21,145
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",22,63
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",23,34
+BTP171 - Indian Express (Balekundri),0,19
+BTP171 - Indian Express (Balekundri),1,10
+BTP171 - Indian Express (Balekundri),2,6
+BTP171 - Indian Express (Balekundri),3,8
+BTP171 - Indian Express (Balekundri),4,14
+BTP171 - Indian Express (Balekundri),5,5
+BTP171 - Indian Express (Balekundri),6,16
+BTP171 - Indian Express (Balekundri),7,9
+BTP171 - Indian Express (Balekundri),8,16
+BTP171 - Indian Express (Balekundri),21,1
+BTP171 - Indian Express (Balekundri),22,1
+BTP171 - Indian Express (Balekundri),23,9
+BTP172 - Nanjappa Circle,0,131
+BTP172 - Nanjappa Circle,1,55
+BTP172 - Nanjappa Circle,2,73
+BTP172 - Nanjappa Circle,3,30
+BTP172 - Nanjappa Circle,4,60
+BTP172 - Nanjappa Circle,5,57
+BTP172 - Nanjappa Circle,6,42
+BTP172 - Nanjappa Circle,7,6
+BTP172 - Nanjappa Circle,20,21
+BTP172 - Nanjappa Circle,21,19
+BTP172 - Nanjappa Circle,22,103
+BTP172 - Nanjappa Circle,23,179
+BTP173 - TMC,0,16
+BTP173 - TMC,1,25
+BTP173 - TMC,2,11
+BTP173 - TMC,3,29
+BTP173 - TMC,4,21
+BTP173 - TMC,5,18
+BTP173 - TMC,6,5
+BTP173 - TMC,7,1
+BTP173 - TMC,9,2
+BTP173 - TMC,20,1
+BTP173 - TMC,21,7
+BTP173 - TMC,22,6
+BTP173 - TMC,23,10
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",0,52
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",1,15
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",2,13
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",3,7
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",4,9
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",5,17
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",6,12
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",7,6
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",8,1
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",19,1
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",20,6
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",21,6
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",22,10
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",23,41
+"BTP177 - Aurobindo Circle, ORR",0,11
+"BTP177 - Aurobindo Circle, ORR",1,11
+"BTP177 - Aurobindo Circle, ORR",2,11
+"BTP177 - Aurobindo Circle, ORR",3,16
+"BTP177 - Aurobindo Circle, ORR",4,5
+"BTP177 - Aurobindo Circle, ORR",5,27
+"BTP177 - Aurobindo Circle, ORR",6,29
+"BTP177 - Aurobindo Circle, ORR",7,16
+"BTP177 - Aurobindo Circle, ORR",8,3
+"BTP177 - Aurobindo Circle, ORR",9,3
+"BTP177 - Aurobindo Circle, ORR",11,2
+"BTP177 - Aurobindo Circle, ORR",20,5
+"BTP177 - Aurobindo Circle, ORR",21,17
+"BTP177 - Aurobindo Circle, ORR",22,13
+"BTP177 - Aurobindo Circle, ORR",23,17
+"BTP178 - 18th Main, Marenahalli",2,1
+"BTP178 - 18th Main, Marenahalli",3,3
+"BTP178 - 18th Main, Marenahalli",4,1
+"BTP178 - 18th Main, Marenahalli",22,1
+"BTP178 - 18th Main, Marenahalli",23,1
+"BTP179 - 9th Block, 28th Main, Jayanagar",0,3
+"BTP179 - 9th Block, 28th Main, Jayanagar",1,1
+"BTP179 - 9th Block, 28th Main, Jayanagar",2,2
+"BTP179 - 9th Block, 28th Main, Jayanagar",3,12
+"BTP179 - 9th Block, 28th Main, Jayanagar",4,3
+"BTP179 - 9th Block, 28th Main, Jayanagar",6,1
+"BTP179 - 9th Block, 28th Main, Jayanagar",7,31
+"BTP179 - 9th Block, 28th Main, Jayanagar",8,4
+"BTP179 - 9th Block, 28th Main, Jayanagar",20,13
+"BTP179 - 9th Block, 28th Main, Jayanagar",21,20
+"BTP179 - 9th Block, 28th Main, Jayanagar",22,19
+"BTP179 - 9th Block, 28th Main, Jayanagar",23,1
+BTP180 - Swagath Poornima Theatre,0,14
+BTP180 - Swagath Poornima Theatre,1,7
+BTP180 - Swagath Poornima Theatre,2,22
+BTP180 - Swagath Poornima Theatre,3,11
+BTP180 - Swagath Poornima Theatre,4,25
+BTP180 - Swagath Poornima Theatre,5,28
+BTP180 - Swagath Poornima Theatre,6,27
+BTP180 - Swagath Poornima Theatre,19,17
+BTP180 - Swagath Poornima Theatre,20,36
+BTP180 - Swagath Poornima Theatre,21,18
+BTP180 - Swagath Poornima Theatre,22,26
+BTP180 - Swagath Poornima Theatre,23,30
+BTP181 - Bileka Halli Junction,0,1
+BTP181 - Bileka Halli Junction,4,2
+BTP181 - Bileka Halli Junction,5,1
+BTP181 - Bileka Halli Junction,6,2
+BTP181 - Bileka Halli Junction,23,2
+"BTP182 - 19th Main Junction, Rajajinagar",0,267
+"BTP182 - 19th Main Junction, Rajajinagar",1,155
+"BTP182 - 19th Main Junction, Rajajinagar",2,312
+"BTP182 - 19th Main Junction, Rajajinagar",3,212
+"BTP182 - 19th Main Junction, Rajajinagar",4,105
+"BTP182 - 19th Main Junction, Rajajinagar",5,67
+"BTP182 - 19th Main Junction, Rajajinagar",6,30
+"BTP182 - 19th Main Junction, Rajajinagar",7,3
+"BTP182 - 19th Main Junction, Rajajinagar",8,23
+"BTP182 - 19th Main Junction, Rajajinagar",9,2
+"BTP182 - 19th Main Junction, Rajajinagar",18,4
+"BTP182 - 19th Main Junction, Rajajinagar",20,9
+"BTP182 - 19th Main Junction, Rajajinagar",21,51
+"BTP182 - 19th Main Junction, Rajajinagar",22,25
+"BTP182 - 19th Main Junction, Rajajinagar",23,125
+BTP184 - Lalbagh West Gate,0,20
+BTP184 - Lalbagh West Gate,1,2
+BTP184 - Lalbagh West Gate,2,31
+BTP184 - Lalbagh West Gate,3,7
+BTP184 - Lalbagh West Gate,4,41
+BTP184 - Lalbagh West Gate,5,21
+BTP184 - Lalbagh West Gate,6,3
+BTP184 - Lalbagh West Gate,7,4
+BTP184 - Lalbagh West Gate,20,2
+BTP184 - Lalbagh West Gate,21,50
+BTP184 - Lalbagh West Gate,22,20
+BTP184 - Lalbagh West Gate,23,14
+BTP185 - RV Teachers College,0,6
+BTP185 - RV Teachers College,1,1
+BTP185 - RV Teachers College,3,3
+BTP185 - RV Teachers College,4,11
+BTP185 - RV Teachers College,5,16
+BTP185 - RV Teachers College,6,2
+BTP185 - RV Teachers College,8,2
+BTP185 - RV Teachers College,20,2
+BTP185 - RV Teachers College,21,4
+BTP185 - RV Teachers College,22,3
+BTP185 - RV Teachers College,23,7
+"BTP186 - 9th Cross, 4th Main, Jayanagar",0,48
+"BTP186 - 9th Cross, 4th Main, Jayanagar",1,17
+"BTP186 - 9th Cross, 4th Main, Jayanagar",2,47
+"BTP186 - 9th Cross, 4th Main, Jayanagar",3,24
+"BTP186 - 9th Cross, 4th Main, Jayanagar",4,29
+"BTP186 - 9th Cross, 4th Main, Jayanagar",5,51
+"BTP186 - 9th Cross, 4th Main, Jayanagar",6,41
+"BTP186 - 9th Cross, 4th Main, Jayanagar",7,16
+"BTP186 - 9th Cross, 4th Main, Jayanagar",8,36
+"BTP186 - 9th Cross, 4th Main, Jayanagar",9,25
+"BTP186 - 9th Cross, 4th Main, Jayanagar",11,11
+"BTP186 - 9th Cross, 4th Main, Jayanagar",17,6
+"BTP186 - 9th Cross, 4th Main, Jayanagar",20,6
+"BTP186 - 9th Cross, 4th Main, Jayanagar",21,89
+"BTP186 - 9th Cross, 4th Main, Jayanagar",22,61
+"BTP186 - 9th Cross, 4th Main, Jayanagar",23,39
+BTP187 - South End Circle,0,13
+BTP187 - South End Circle,1,1
+BTP187 - South End Circle,2,4
+BTP187 - South End Circle,3,3
+BTP187 - South End Circle,4,2
+BTP187 - South End Circle,5,13
+BTP187 - South End Circle,6,1
+BTP187 - South End Circle,7,2
+BTP187 - South End Circle,8,2
+BTP187 - South End Circle,10,2
+BTP187 - South End Circle,11,5
+BTP187 - South End Circle,21,3
+BTP187 - South End Circle,22,3
+BTP187 - South End Circle,23,2
+"BTP188 - 27th Cross, 4th Main, Jayanagar",0,38
+"BTP188 - 27th Cross, 4th Main, Jayanagar",1,25
+"BTP188 - 27th Cross, 4th Main, Jayanagar",2,43
+"BTP188 - 27th Cross, 4th Main, Jayanagar",3,58
+"BTP188 - 27th Cross, 4th Main, Jayanagar",4,60
+"BTP188 - 27th Cross, 4th Main, Jayanagar",5,12
+"BTP188 - 27th Cross, 4th Main, Jayanagar",6,4
+"BTP188 - 27th Cross, 4th Main, Jayanagar",8,2
+"BTP188 - 27th Cross, 4th Main, Jayanagar",22,23
+"BTP188 - 27th Cross, 4th Main, Jayanagar",23,29
+"BTP189 - New Diagonal Road, Jayanagar",0,75
+"BTP189 - New Diagonal Road, Jayanagar",1,29
+"BTP189 - New Diagonal Road, Jayanagar",2,52
+"BTP189 - New Diagonal Road, Jayanagar",3,135
+"BTP189 - New Diagonal Road, Jayanagar",4,51
+"BTP189 - New Diagonal Road, Jayanagar",5,34
+"BTP189 - New Diagonal Road, Jayanagar",6,39
+"BTP189 - New Diagonal Road, Jayanagar",7,23
+"BTP189 - New Diagonal Road, Jayanagar",8,8
+"BTP189 - New Diagonal Road, Jayanagar",9,2
+"BTP189 - New Diagonal Road, Jayanagar",10,5
+"BTP189 - New Diagonal Road, Jayanagar",18,2
+"BTP189 - New Diagonal Road, Jayanagar",19,2
+"BTP189 - New Diagonal Road, Jayanagar",20,9
+"BTP189 - New Diagonal Road, Jayanagar",21,9
+"BTP189 - New Diagonal Road, Jayanagar",22,51
+"BTP189 - New Diagonal Road, Jayanagar",23,76
+"BTP190 - 36th Cross, 4th Main, Jayanagar",0,4
+"BTP190 - 36th Cross, 4th Main, Jayanagar",1,3
+"BTP190 - 36th Cross, 4th Main, Jayanagar",2,9
+"BTP190 - 36th Cross, 4th Main, Jayanagar",3,8
+"BTP190 - 36th Cross, 4th Main, Jayanagar",4,8
+"BTP190 - 36th Cross, 4th Main, Jayanagar",5,9
+"BTP190 - 36th Cross, 4th Main, Jayanagar",6,17
+"BTP190 - 36th Cross, 4th Main, Jayanagar",7,1
+"BTP190 - 36th Cross, 4th Main, Jayanagar",21,7
+"BTP190 - 36th Cross, 4th Main, Jayanagar",22,10
+"BTP190 - 36th Cross, 4th Main, Jayanagar",23,69
+"BTP191 - 40th Cross, 4th Main, Jayanagar",1,2
+"BTP191 - 40th Cross, 4th Main, Jayanagar",3,9
+"BTP191 - 40th Cross, 4th Main, Jayanagar",4,3
+"BTP191 - 40th Cross, 4th Main, Jayanagar",5,14
+"BTP191 - 40th Cross, 4th Main, Jayanagar",6,5
+"BTP191 - 40th Cross, 4th Main, Jayanagar",7,3
+"BTP191 - 40th Cross, 4th Main, Jayanagar",12,2
+"BTP191 - 40th Cross, 4th Main, Jayanagar",20,16
+"BTP191 - 40th Cross, 4th Main, Jayanagar",21,18
+"BTP191 - 40th Cross, 4th Main, Jayanagar",22,31
+"BTP191 - 40th Cross, 4th Main, Jayanagar",23,2
+BTP192 - Urvashi Theater,0,19
+BTP192 - Urvashi Theater,1,24
+BTP192 - Urvashi Theater,2,86
+BTP192 - Urvashi Theater,3,56
+BTP192 - Urvashi Theater,4,78
+BTP192 - Urvashi Theater,5,64
+BTP192 - Urvashi Theater,6,31
+BTP192 - Urvashi Theater,7,9
+BTP192 - Urvashi Theater,8,7
+BTP192 - Urvashi Theater,9,1
+BTP192 - Urvashi Theater,19,5
+BTP192 - Urvashi Theater,20,27
+BTP192 - Urvashi Theater,21,89
+BTP192 - Urvashi Theater,22,71
+BTP192 - Urvashi Theater,23,58
+BTP193 - Vasavi Circle,0,4
+BTP193 - Vasavi Circle,1,8
+BTP193 - Vasavi Circle,2,2
+BTP193 - Vasavi Circle,4,5
+BTP193 - Vasavi Circle,5,8
+BTP193 - Vasavi Circle,6,19
+BTP193 - Vasavi Circle,7,14
+BTP193 - Vasavi Circle,8,5
+BTP193 - Vasavi Circle,21,5
+BTP193 - Vasavi Circle,22,35
+BTP193 - Vasavi Circle,23,8
+BTP196 - Sarakki Main Road,1,5
+BTP196 - Sarakki Main Road,5,14
+BTP196 - Sarakki Main Road,6,5
+BTP196 - Sarakki Main Road,7,3
+BTP196 - Sarakki Main Road,8,6
+BTP196 - Sarakki Main Road,9,1
+BTP196 - Sarakki Main Road,18,16
+BTP196 - Sarakki Main Road,19,55
+BTP196 - Sarakki Main Road,21,16
+BTP196 - Sarakki Main Road,22,16
+BTP196 - Sarakki Main Road,23,1
+"BTP197 - 9th Cross, 24th Main, JP Nagar",0,22
+"BTP197 - 9th Cross, 24th Main, JP Nagar",1,13
+"BTP197 - 9th Cross, 24th Main, JP Nagar",2,24
+"BTP197 - 9th Cross, 24th Main, JP Nagar",3,29
+"BTP197 - 9th Cross, 24th Main, JP Nagar",4,21
+"BTP197 - 9th Cross, 24th Main, JP Nagar",5,26
+"BTP197 - 9th Cross, 24th Main, JP Nagar",6,38
+"BTP197 - 9th Cross, 24th Main, JP Nagar",7,17
+"BTP197 - 9th Cross, 24th Main, JP Nagar",8,1
+"BTP197 - 9th Cross, 24th Main, JP Nagar",9,10
+"BTP197 - 9th Cross, 24th Main, JP Nagar",10,1
+"BTP197 - 9th Cross, 24th Main, JP Nagar",11,3
+"BTP197 - 9th Cross, 24th Main, JP Nagar",18,7
+"BTP197 - 9th Cross, 24th Main, JP Nagar",19,10
+"BTP197 - 9th Cross, 24th Main, JP Nagar",20,1
+"BTP197 - 9th Cross, 24th Main, JP Nagar",21,4
+"BTP197 - 9th Cross, 24th Main, JP Nagar",22,18
+"BTP197 - 9th Cross, 24th Main, JP Nagar",23,39
+"BTP198 - 9th Cross, 8th Main, JP Nagar",0,2
+"BTP198 - 9th Cross, 8th Main, JP Nagar",1,2
+"BTP198 - 9th Cross, 8th Main, JP Nagar",2,1
+"BTP198 - 9th Cross, 8th Main, JP Nagar",3,1
+"BTP198 - 9th Cross, 8th Main, JP Nagar",5,3
+"BTP198 - 9th Cross, 8th Main, JP Nagar",6,1
+"BTP198 - 9th Cross, 8th Main, JP Nagar",7,1
+"BTP198 - 9th Cross, 8th Main, JP Nagar",21,3
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",0,1
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",1,4
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",2,8
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",4,4
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",5,1
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",6,1
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",9,4
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",20,2
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",21,1
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",22,1
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",23,1
+"BTP202 - East End Main Road, Jayanagar",0,6
+"BTP202 - East End Main Road, Jayanagar",1,4
+"BTP202 - East End Main Road, Jayanagar",2,12
+"BTP202 - East End Main Road, Jayanagar",3,28
+"BTP202 - East End Main Road, Jayanagar",4,4
+"BTP202 - East End Main Road, Jayanagar",5,4
+"BTP202 - East End Main Road, Jayanagar",6,6
+"BTP202 - East End Main Road, Jayanagar",7,1
+"BTP202 - East End Main Road, Jayanagar",8,3
+"BTP202 - East End Main Road, Jayanagar",19,1
+"BTP202 - East End Main Road, Jayanagar",20,14
+"BTP202 - East End Main Road, Jayanagar",21,31
+"BTP202 - East End Main Road, Jayanagar",22,22
+"BTP202 - East End Main Road, Jayanagar",23,6
+BTP203 - RRMR Junction,0,10
+BTP203 - RRMR Junction,1,14
+BTP203 - RRMR Junction,2,9
+BTP203 - RRMR Junction,3,10
+BTP203 - RRMR Junction,4,1
+BTP203 - RRMR Junction,5,4
+BTP203 - RRMR Junction,7,4
+BTP203 - RRMR Junction,8,3
+BTP203 - RRMR Junction,9,3
+BTP203 - RRMR Junction,17,17
+BTP203 - RRMR Junction,18,8
+BTP203 - RRMR Junction,19,2
+BTP203 - RRMR Junction,20,9
+BTP203 - RRMR Junction,21,7
+BTP203 - RRMR Junction,22,23
+BTP203 - RRMR Junction,23,6
+"BTP204 - ESI Hospital, Rajajinagar",0,75
+"BTP204 - ESI Hospital, Rajajinagar",1,27
+"BTP204 - ESI Hospital, Rajajinagar",2,17
+"BTP204 - ESI Hospital, Rajajinagar",3,2
+"BTP204 - ESI Hospital, Rajajinagar",4,16
+"BTP204 - ESI Hospital, Rajajinagar",5,13
+"BTP204 - ESI Hospital, Rajajinagar",6,19
+"BTP204 - ESI Hospital, Rajajinagar",7,24
+"BTP204 - ESI Hospital, Rajajinagar",8,14
+"BTP204 - ESI Hospital, Rajajinagar",19,11
+"BTP204 - ESI Hospital, Rajajinagar",20,18
+"BTP204 - ESI Hospital, Rajajinagar",21,119
+"BTP204 - ESI Hospital, Rajajinagar",22,160
+"BTP204 - ESI Hospital, Rajajinagar",23,123
+BTP205 - Modi Hospital Junction,0,78
+BTP205 - Modi Hospital Junction,1,54
+BTP205 - Modi Hospital Junction,2,90
+BTP205 - Modi Hospital Junction,3,135
+BTP205 - Modi Hospital Junction,4,162
+BTP205 - Modi Hospital Junction,5,114
+BTP205 - Modi Hospital Junction,6,87
+BTP205 - Modi Hospital Junction,7,37
+BTP205 - Modi Hospital Junction,8,11
+BTP205 - Modi Hospital Junction,9,29
+BTP205 - Modi Hospital Junction,19,11
+BTP205 - Modi Hospital Junction,20,21
+BTP205 - Modi Hospital Junction,21,31
+BTP205 - Modi Hospital Junction,22,44
+BTP205 - Modi Hospital Junction,23,141
+"BTP206 - Shankara Mutt Circle, Vijayanagar",0,84
+"BTP206 - Shankara Mutt Circle, Vijayanagar",1,59
+"BTP206 - Shankara Mutt Circle, Vijayanagar",2,27
+"BTP206 - Shankara Mutt Circle, Vijayanagar",3,83
+"BTP206 - Shankara Mutt Circle, Vijayanagar",4,86
+"BTP206 - Shankara Mutt Circle, Vijayanagar",5,128
+"BTP206 - Shankara Mutt Circle, Vijayanagar",6,61
+"BTP206 - Shankara Mutt Circle, Vijayanagar",7,9
+"BTP206 - Shankara Mutt Circle, Vijayanagar",8,3
+"BTP206 - Shankara Mutt Circle, Vijayanagar",19,18
+"BTP206 - Shankara Mutt Circle, Vijayanagar",20,8
+"BTP206 - Shankara Mutt Circle, Vijayanagar",21,45
+"BTP206 - Shankara Mutt Circle, Vijayanagar",22,71
+"BTP206 - Shankara Mutt Circle, Vijayanagar",23,37
+BTP207 - 8th Main Road Basaveshwara Nagar,0,2
+BTP207 - 8th Main Road Basaveshwara Nagar,1,1
+BTP207 - 8th Main Road Basaveshwara Nagar,2,2
+BTP207 - 8th Main Road Basaveshwara Nagar,3,7
+BTP207 - 8th Main Road Basaveshwara Nagar,4,25
+BTP207 - 8th Main Road Basaveshwara Nagar,5,49
+BTP207 - 8th Main Road Basaveshwara Nagar,6,46
+BTP207 - 8th Main Road Basaveshwara Nagar,7,13
+BTP207 - 8th Main Road Basaveshwara Nagar,8,6
+BTP207 - 8th Main Road Basaveshwara Nagar,19,9
+BTP207 - 8th Main Road Basaveshwara Nagar,20,8
+BTP207 - 8th Main Road Basaveshwara Nagar,21,20
+BTP207 - 8th Main Road Basaveshwara Nagar,22,9
+BTP207 - 8th Main Road Basaveshwara Nagar,23,16
+BTP208 - Havanur Circle,0,45
+BTP208 - Havanur Circle,1,24
+BTP208 - Havanur Circle,2,54
+BTP208 - Havanur Circle,3,69
+BTP208 - Havanur Circle,4,121
+BTP208 - Havanur Circle,5,167
+BTP208 - Havanur Circle,6,68
+BTP208 - Havanur Circle,7,74
+BTP208 - Havanur Circle,8,11
+BTP208 - Havanur Circle,9,19
+BTP208 - Havanur Circle,19,12
+BTP208 - Havanur Circle,20,29
+BTP208 - Havanur Circle,21,34
+BTP208 - Havanur Circle,22,52
+BTP208 - Havanur Circle,23,33
+"BTP210 - 50th cross, 12th Main , Rajajinagar",0,31
+"BTP210 - 50th cross, 12th Main , Rajajinagar",1,18
+"BTP210 - 50th cross, 12th Main , Rajajinagar",2,10
+"BTP210 - 50th cross, 12th Main , Rajajinagar",3,9
+"BTP210 - 50th cross, 12th Main , Rajajinagar",4,34
+"BTP210 - 50th cross, 12th Main , Rajajinagar",5,56
+"BTP210 - 50th cross, 12th Main , Rajajinagar",6,62
+"BTP210 - 50th cross, 12th Main , Rajajinagar",7,17
+"BTP210 - 50th cross, 12th Main , Rajajinagar",8,16
+"BTP210 - 50th cross, 12th Main , Rajajinagar",19,3
+"BTP210 - 50th cross, 12th Main , Rajajinagar",20,5
+"BTP210 - 50th cross, 12th Main , Rajajinagar",21,58
+"BTP210 - 50th cross, 12th Main , Rajajinagar",22,75
+"BTP210 - 50th cross, 12th Main , Rajajinagar",23,61
+BTP211 - Central Street Junction,0,301
+BTP211 - Central Street Junction,1,239
+BTP211 - Central Street Junction,2,447
+BTP211 - Central Street Junction,3,467
+BTP211 - Central Street Junction,4,664
+BTP211 - Central Street Junction,5,712
+BTP211 - Central Street Junction,6,516
+BTP211 - Central Street Junction,7,306
+BTP211 - Central Street Junction,8,275
+BTP211 - Central Street Junction,9,110
+BTP211 - Central Street Junction,10,43
+BTP211 - Central Street Junction,11,88
+BTP211 - Central Street Junction,12,62
+BTP211 - Central Street Junction,13,21
+BTP211 - Central Street Junction,18,6
+BTP211 - Central Street Junction,19,126
+BTP211 - Central Street Junction,20,109
+BTP211 - Central Street Junction,21,205
+BTP211 - Central Street Junction,22,295
+BTP211 - Central Street Junction,23,396
+BTP212 - Minto Junction,0,1
+BTP212 - Minto Junction,1,3
+BTP212 - Minto Junction,2,9
+BTP212 - Minto Junction,3,15
+BTP212 - Minto Junction,4,11
+BTP212 - Minto Junction,5,5
+BTP212 - Minto Junction,6,7
+BTP212 - Minto Junction,8,1
+BTP212 - Minto Junction,19,5
+BTP212 - Minto Junction,20,4
+BTP212 - Minto Junction,21,6
+BTP212 - Minto Junction,22,4
+BTP212 - Minto Junction,23,7
+BTP213 - Royan Circle,1,4
+BTP213 - Royan Circle,2,7
+BTP213 - Royan Circle,6,1
+BTP213 - Royan Circle,19,2
+BTP213 - Royan Circle,20,2
+BTP213 - Royan Circle,21,1
+BTP213 - Royan Circle,22,2
+BTP213 - Royan Circle,23,2
+BTP214 - 5th Main Chamrajpet  Junction,0,20
+BTP214 - 5th Main Chamrajpet  Junction,1,8
+BTP214 - 5th Main Chamrajpet  Junction,2,12
+BTP214 - 5th Main Chamrajpet  Junction,3,18
+BTP214 - 5th Main Chamrajpet  Junction,4,12
+BTP214 - 5th Main Chamrajpet  Junction,5,55
+BTP214 - 5th Main Chamrajpet  Junction,6,33
+BTP214 - 5th Main Chamrajpet  Junction,7,26
+BTP214 - 5th Main Chamrajpet  Junction,20,4
+BTP214 - 5th Main Chamrajpet  Junction,21,30
+BTP214 - 5th Main Chamrajpet  Junction,22,13
+BTP214 - 5th Main Chamrajpet  Junction,23,21
+BTP215 - Vanivillas Junction,0,31
+BTP215 - Vanivillas Junction,1,27
+BTP215 - Vanivillas Junction,2,34
+BTP215 - Vanivillas Junction,3,24
+BTP215 - Vanivillas Junction,4,50
+BTP215 - Vanivillas Junction,5,69
+BTP215 - Vanivillas Junction,6,69
+BTP215 - Vanivillas Junction,7,17
+BTP215 - Vanivillas Junction,8,1
+BTP215 - Vanivillas Junction,20,4
+BTP215 - Vanivillas Junction,21,23
+BTP215 - Vanivillas Junction,22,41
+BTP215 - Vanivillas Junction,23,44
+BTP216 - Yediyur Junction,0,62
+BTP216 - Yediyur Junction,1,35
+BTP216 - Yediyur Junction,2,1
+BTP216 - Yediyur Junction,3,2
+BTP216 - Yediyur Junction,4,1
+BTP216 - Yediyur Junction,5,5
+BTP216 - Yediyur Junction,6,3
+BTP216 - Yediyur Junction,8,5
+BTP216 - Yediyur Junction,22,20
+BTP216 - Yediyur Junction,23,38
+BTP217 - Baleyele Junction,0,6
+BTP217 - Baleyele Junction,1,9
+BTP217 - Baleyele Junction,2,13
+BTP217 - Baleyele Junction,3,17
+BTP217 - Baleyele Junction,4,15
+BTP217 - Baleyele Junction,5,4
+BTP217 - Baleyele Junction,6,6
+BTP217 - Baleyele Junction,7,5
+BTP217 - Baleyele Junction,20,1
+BTP217 - Baleyele Junction,21,2
+BTP217 - Baleyele Junction,22,3
+BTP217 - Baleyele Junction,23,4
+BTP218 - Syndicate Bank Junction,0,46
+BTP218 - Syndicate Bank Junction,1,46
+BTP218 - Syndicate Bank Junction,2,51
+BTP218 - Syndicate Bank Junction,3,34
+BTP218 - Syndicate Bank Junction,4,24
+BTP218 - Syndicate Bank Junction,5,18
+BTP218 - Syndicate Bank Junction,6,31
+BTP218 - Syndicate Bank Junction,7,13
+BTP218 - Syndicate Bank Junction,8,21
+BTP218 - Syndicate Bank Junction,9,2
+BTP218 - Syndicate Bank Junction,10,13
+BTP218 - Syndicate Bank Junction,11,3
+BTP218 - Syndicate Bank Junction,17,7
+BTP218 - Syndicate Bank Junction,18,8
+BTP218 - Syndicate Bank Junction,19,2
+BTP218 - Syndicate Bank Junction,20,2
+BTP218 - Syndicate Bank Junction,21,16
+BTP218 - Syndicate Bank Junction,22,3
+BTP218 - Syndicate Bank Junction,23,11
+BTP219 - Canara Bank Junction,0,31
+BTP219 - Canara Bank Junction,1,27
+BTP219 - Canara Bank Junction,2,36
+BTP219 - Canara Bank Junction,3,54
+BTP219 - Canara Bank Junction,4,64
+BTP219 - Canara Bank Junction,5,48
+BTP219 - Canara Bank Junction,6,53
+BTP219 - Canara Bank Junction,7,18
+BTP219 - Canara Bank Junction,8,14
+BTP219 - Canara Bank Junction,16,1
+BTP219 - Canara Bank Junction,20,2
+BTP219 - Canara Bank Junction,21,7
+BTP219 - Canara Bank Junction,22,2
+BTP219 - Canara Bank Junction,23,1
+BTP220 - Puttanna Junction,0,12
+BTP220 - Puttanna Junction,1,43
+BTP220 - Puttanna Junction,2,46
+BTP220 - Puttanna Junction,3,16
+BTP220 - Puttanna Junction,4,20
+BTP220 - Puttanna Junction,5,42
+BTP220 - Puttanna Junction,6,53
+BTP220 - Puttanna Junction,7,34
+BTP220 - Puttanna Junction,8,1
+BTP220 - Puttanna Junction,21,17
+BTP220 - Puttanna Junction,22,6
+BTP220 - Puttanna Junction,23,4
+"BTP221 - 15th Cross, 24th Main, JP Nagar",1,10
+"BTP221 - 15th Cross, 24th Main, JP Nagar",2,14
+"BTP221 - 15th Cross, 24th Main, JP Nagar",3,20
+"BTP221 - 15th Cross, 24th Main, JP Nagar",4,18
+"BTP221 - 15th Cross, 24th Main, JP Nagar",5,7
+"BTP221 - 15th Cross, 24th Main, JP Nagar",6,17
+"BTP221 - 15th Cross, 24th Main, JP Nagar",7,4
+"BTP221 - 15th Cross, 24th Main, JP Nagar",8,7
+"BTP221 - 15th Cross, 24th Main, JP Nagar",11,1
+"BTP221 - 15th Cross, 24th Main, JP Nagar",20,6
+"BTP221 - 15th Cross, 24th Main, JP Nagar",21,5
+"BTP221 - 15th Cross, 24th Main, JP Nagar",22,5
+"BTP221 - 15th Cross, 24th Main, JP Nagar",23,2
+BTP222 - Delmia Circle,0,8
+BTP222 - Delmia Circle,1,2
+BTP222 - Delmia Circle,2,10
+BTP222 - Delmia Circle,3,3
+BTP222 - Delmia Circle,4,6
+BTP222 - Delmia Circle,5,5
+BTP222 - Delmia Circle,6,10
+BTP222 - Delmia Circle,8,2
+BTP222 - Delmia Circle,9,2
+BTP222 - Delmia Circle,20,2
+BTP222 - Delmia Circle,21,29
+BTP222 - Delmia Circle,22,12
+BTP222 - Delmia Circle,23,7
+BTP225 - Geetha Junction,0,5
+BTP225 - Geetha Junction,1,34
+BTP225 - Geetha Junction,2,37
+BTP225 - Geetha Junction,3,53
+BTP225 - Geetha Junction,4,50
+BTP225 - Geetha Junction,5,34
+BTP225 - Geetha Junction,6,22
+BTP225 - Geetha Junction,7,26
+BTP225 - Geetha Junction,8,3
+BTP225 - Geetha Junction,9,3
+BTP225 - Geetha Junction,10,1
+BTP225 - Geetha Junction,20,3
+BTP225 - Geetha Junction,22,5
+BTP225 - Geetha Junction,23,11
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",0,15
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",1,27
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",2,98
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",3,78
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",4,63
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",5,50
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",6,43
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",7,24
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",8,7
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",9,6
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",19,6
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",20,15
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",21,4
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",22,40
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",23,16

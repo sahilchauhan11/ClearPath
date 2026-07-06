@@ -1,0 +1,90 @@
+[
+  {
+    "feature": "main_road_rate",
+    "importance": 0.1714
+  },
+  {
+    "feature": "unique_vehicle_types",
+    "importance": 0.1398
+  },
+  {
+    "feature": "unique_days",
+    "importance": 0.1193
+  },
+  {
+    "feature": "peak_rate",
+    "importance": 0.0896
+  },
+  {
+    "feature": "scooter_rate",
+    "importance": 0.0749
+  },
+  {
+    "feature": "avg_vehicle_weight",
+    "importance": 0.0563
+  },
+  {
+    "feature": "total_violations",
+    "importance": 0.0499
+  },
+  {
+    "feature": "car_rate",
+    "importance": 0.0497
+  },
+  {
+    "feature": "lon",
+    "importance": 0.0355
+  },
+  {
+    "feature": "footpath_rate",
+    "importance": 0.0344
+  },
+  {
+    "feature": "multi_viol_rate",
+    "importance": 0.0297
+  },
+  {
+    "feature": "corrected_freq",
+    "importance": 0.0262
+  },
+  {
+    "feature": "violations_per_day",
+    "importance": 0.0244
+  },
+  {
+    "feature": "avg_hour",
+    "importance": 0.0176
+  },
+  {
+    "feature": "std_hour",
+    "importance": 0.0166
+  },
+  {
+    "feature": "lat",
+    "importance": 0.0159
+  },
+  {
+    "feature": "evening_peak_rate",
+    "importance": 0.0158
+  },
+  {
+    "feature": "night_rate",
+    "importance": 0.0141
+  },
+  {
+    "feature": "weekend_rate",
+    "importance": 0.0138
+  },
+  {
+    "feature": "morning_peak_rate",
+    "importance": 0.0051
+  },
+  {
+    "feature": "unique_months",
+    "importance": 0.0
+  },
+  {
+    "feature": "norm_violations",
+    "importance": 0.0
+  }
+]

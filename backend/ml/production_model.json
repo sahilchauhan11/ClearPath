@@ -1,0 +1,26 @@
+{
+  "model": "Ensemble",
+  "trained_at": "2026-07-06 13:18:27",
+  "dataset_rows": 298445,
+  "dataset_features": 22,
+  "training_time_sec": 4,
+  "selection_reason": "Selected automatically: F1 and Recall tied, but achieved higher AUC (0.969).",
+  "ranking": [
+    {
+      "rank": 1,
+      "model": "Ensemble"
+    },
+    {
+      "rank": 2,
+      "model": "CatBoost"
+    },
+    {
+      "rank": 3,
+      "model": "Logistic Regression"
+    },
+    {
+      "rank": 4,
+      "model": "XGBoost"
+    }
+  ]
+}

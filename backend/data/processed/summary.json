@@ -1,0 +1,14 @@
+{
+  "total_violations": 298445,
+  "total_junctions": 168,
+  "critical_junctions": 5,
+  "high_junctions": 15,
+  "total_stations": 54,
+  "date_range_start": "2023-11-09",
+  "date_range_end": "2024-04-08",
+  "night_patrol_pct": 60.1,
+  "multi_viol_pct": 13.4,
+  "top_junction": "Safina Plaza Junction",
+  "top_junction_pdi": 100.0,
+  "top_station": "Upparpet"
+}

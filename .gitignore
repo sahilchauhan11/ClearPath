@@ -1,0 +1,106 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+
+# ── Virtual environments ───────────────────────────────────
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ── Raw dataset (109 MB — too large for GitHub, share via Drive/S3) ──
+backend/data/raw/violations.csv
+# Keep the raw folder placeholder so the directory exists after clone
+!backend/data/raw/.gitkeep
+
+# ── CatBoost training logs ─────────────────────────────────
+catboost_info/
+backend/catboost_info/
+
+# ── Generated PDF briefs ───────────────────────────────────
+backend/data/processed/*.pdf
+
+# ── Flask / environment ────────────────────────────────────
+instance/
+.webassets-cache
+flask_session/
+
+# ── Environment variables ──────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── OS files ───────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / editors ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# ── Jupyter ───────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+logs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Coverage / test artifacts ──────────────────────────────
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ── MyPy ──────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Frontend (React/Vite) ─────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+.npm/

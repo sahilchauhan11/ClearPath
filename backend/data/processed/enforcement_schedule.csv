@@ -1,0 +1,71 @@
+junction_name,junction_short,btp_code,police_station,pdi_score,pdi_tier,slot_violations,lat,lon,day,shift,expected_reduction_pct
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,760.0,12.9812149,77.6087344,Monday,Morning (06-12h),0.35
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,378.0,12.976877349999999,77.5764773,Monday,Morning (06-12h),0.283
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,326.0,12.9840429,77.60345715,Monday,Morning (06-12h),0.248
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,94.0,12.9643737,77.57697525,Monday,Morning (06-12h),0.337
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,103.0,12.9744125,77.5789383,Monday,Morning (06-12h),0.298
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,656.0,12.9643737,77.57697525,Monday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,295.0,12.9789725,77.5786069,Monday,Evening (16-22h),0.309
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,128.0,12.9744125,77.5789383,Monday,Evening (16-22h),0.298
+BTP057 - Anand Rao Junction,Anand Rao Junction,BTP057,Upparpet,69.9,High,144.0,12.9792695,77.5748678,Monday,Evening (16-22h),0.245
+"BTP083 - AS Char Street, Mysore Road","AS Char Street, Mysore Road",BTP083,Chamarajpet,71.2,High,116.0,12.96638385,77.57455235,Monday,Evening (16-22h),0.249
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,320.0,12.9812149,77.6087344,Tuesday,Morning (06-12h),0.35
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,157.0,12.976877349999999,77.5764773,Tuesday,Morning (06-12h),0.283
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,133.0,12.9744125,77.5789383,Tuesday,Morning (06-12h),0.298
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,158.0,12.9840429,77.60345715,Tuesday,Morning (06-12h),0.248
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,114.0,12.9643737,77.57697525,Tuesday,Morning (06-12h),0.337
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,783.0,12.9643737,77.57697525,Tuesday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,332.0,12.9789725,77.5786069,Tuesday,Evening (16-22h),0.309
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,181.0,12.976877349999999,77.5764773,Tuesday,Evening (16-22h),0.283
+BTP032 - Windsor Circle,Windsor Circle,BTP032,High ground,45.6,Medium,249.0,12.9930851,77.5885741,Tuesday,Evening (16-22h),0.16
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,117.0,12.9744125,77.5789383,Tuesday,Evening (16-22h),0.298
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,417.0,12.9812149,77.6087344,Wednesday,Morning (06-12h),0.35
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,150.0,12.9744125,77.5789383,Wednesday,Morning (06-12h),0.298
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,128.0,12.9643737,77.57697525,Wednesday,Morning (06-12h),0.337
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,128.0,12.976877349999999,77.5764773,Wednesday,Morning (06-12h),0.283
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,129.0,12.9840429,77.60345715,Wednesday,Morning (06-12h),0.248
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,762.0,12.9643737,77.57697525,Wednesday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,400.0,12.9789725,77.5786069,Wednesday,Evening (16-22h),0.309
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,188.0,12.9744125,77.5789383,Wednesday,Evening (16-22h),0.298
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,182.0,12.976877349999999,77.5764773,Wednesday,Evening (16-22h),0.283
+BTP057 - Anand Rao Junction,Anand Rao Junction,BTP057,Upparpet,69.9,High,159.0,12.9792695,77.5748678,Wednesday,Evening (16-22h),0.245
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,452.0,12.9812149,77.6087344,Thursday,Morning (06-12h),0.35
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,110.0,12.9643737,77.57697525,Thursday,Morning (06-12h),0.337
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,132.0,12.9840429,77.60345715,Thursday,Morning (06-12h),0.248
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,108.0,12.9744125,77.5789383,Thursday,Morning (06-12h),0.298
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,80.0,12.9789725,77.5786069,Thursday,Morning (06-12h),0.309
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,596.0,12.9643737,77.57697525,Thursday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,405.0,12.9789725,77.5786069,Thursday,Evening (16-22h),0.309
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,203.0,12.976877349999999,77.5764773,Thursday,Evening (16-22h),0.283
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,185.0,12.9744125,77.5789383,Thursday,Evening (16-22h),0.298
+"BTP083 - AS Char Street, Mysore Road","AS Char Street, Mysore Road",BTP083,Chamarajpet,71.2,High,111.0,12.96638385,77.57455235,Thursday,Evening (16-22h),0.249
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,438.0,12.9812149,77.6087344,Friday,Morning (06-12h),0.35
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,180.0,12.9744125,77.5789383,Friday,Morning (06-12h),0.298
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,150.0,12.976877349999999,77.5764773,Friday,Morning (06-12h),0.283
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,162.0,12.9840429,77.60345715,Friday,Morning (06-12h),0.248
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,80.0,12.9643737,77.57697525,Friday,Morning (06-12h),0.337
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,400.0,12.9643737,77.57697525,Friday,Evening (16-22h),0.337
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,361.0,12.976877349999999,77.5764773,Friday,Evening (16-22h),0.283
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,276.0,12.9789725,77.5786069,Friday,Evening (16-22h),0.309
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,163.0,12.9744125,77.5789383,Friday,Evening (16-22h),0.298
+BTP057 - Anand Rao Junction,Anand Rao Junction,BTP057,Upparpet,69.9,High,186.0,12.9792695,77.5748678,Friday,Evening (16-22h),0.245
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,600.0,12.9812149,77.6087344,Saturday,Morning (06-12h),0.35
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,300.0,12.976877349999999,77.5764773,Saturday,Morning (06-12h),0.283
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,275.0,12.9744125,77.5789383,Saturday,Morning (06-12h),0.298
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,173.0,12.9643737,77.57697525,Saturday,Morning (06-12h),0.337
+BTP057 - Anand Rao Junction,Anand Rao Junction,BTP057,Upparpet,69.9,High,141.0,12.9792695,77.5748678,Saturday,Morning (06-12h),0.245
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,756.0,12.9643737,77.57697525,Saturday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,364.0,12.9789725,77.5786069,Saturday,Evening (16-22h),0.309
+"BTP083 - AS Char Street, Mysore Road","AS Char Street, Mysore Road",BTP083,Chamarajpet,71.2,High,248.0,12.96638385,77.57455235,Saturday,Evening (16-22h),0.249
+BTP057 - Anand Rao Junction,Anand Rao Junction,BTP057,Upparpet,69.9,High,180.0,12.9792695,77.5748678,Saturday,Evening (16-22h),0.245
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,133.0,12.9744125,77.5789383,Saturday,Evening (16-22h),0.298
+BTP051 - Safina Plaza Junction,Safina Plaza Junction,BTP051,Shivajinagar,100.0,Critical,970.0,12.9812149,77.6087344,Sunday,Morning (06-12h),0.35
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,321.0,12.9744125,77.5789383,Sunday,Morning (06-12h),0.298
+BTP211 - Central Street Junction,Central Street Junction,BTP211,Shivajinagar,71.0,High,296.0,12.9840429,77.60345715,Sunday,Morning (06-12h),0.248
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,250.0,12.976877349999999,77.5764773,Sunday,Morning (06-12h),0.283
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,116.0,12.9643737,77.57697525,Sunday,Morning (06-12h),0.337
+BTP082 - KR Market Junction,KR Market Junction,BTP082,City Market,96.3,Critical,491.0,12.9643737,77.57697525,Sunday,Evening (16-22h),0.337
+BTP058 - Subbanna Junction,Subbanna Junction,BTP058,Upparpet,88.4,Critical,390.0,12.9789725,77.5786069,Sunday,Evening (16-22h),0.309
+BTP044 - Sagar Theatre Junction,Sagar Theatre Junction,BTP044,Upparpet,85.2,Critical,185.0,12.9744125,77.5789383,Sunday,Evening (16-22h),0.298
+BTP040 - Elite Junction,Elite Junction,BTP040,Upparpet,80.8,Critical,176.0,12.976877349999999,77.5764773,Sunday,Evening (16-22h),0.283
+"BTP083 - AS Char Street, Mysore Road","AS Char Street, Mysore Road",BTP083,Chamarajpet,71.2,High,170.0,12.96638385,77.57455235,Sunday,Evening (16-22h),0.249

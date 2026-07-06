@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #F8F7F4;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-surface-hover: #F1F0EC;
+  --color-border-subtle: rgba(0, 0, 0, 0.08);
+  --color-border-strong: rgba(0, 0, 0, 0.15);
+
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+
+  --color-amber: #D97706;
+  --color-amber-light: #FBBF24;
+  --color-amber-bg: rgba(217, 119, 6, 0.1);
+
+  --color-red: #DC2626;
+  --color-red-bg: rgba(220, 38, 38, 0.1);
+
+  --color-green: #059669;
+  --color-green-bg: rgba(5, 150, 105, 0.1);
+
+  --color-blue: #0284C7;
+  --color-blue-bg: rgba(2, 132, 199, 0.1);
+  
+  --color-cyan: #059669;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "DM Serif Display", Georgia, serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-base);
+    background-image: radial-gradient(
+      circle at top center,
+      rgba(5, 150, 105, 0.03) 0%,
+      transparent 60%
+    );
+    background-attachment: fixed;
+    color: var(--color-text-primary);
+    min-height: 100vh;
+    font-family: var(--font-sans);
+  }
+}
+
+/* ── Map ──────────────────────────────────────────────────── */
+#map,
+#schedule-map,
+.leaflet-container {
+  background: #E5E3DF !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* Custom Scrollbar for tabs and grids if needed */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
