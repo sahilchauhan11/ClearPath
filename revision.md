@@ -44,8 +44,8 @@ This document provides a fully descriptive, step-by-step breakdown of the three 
 
 ---
 
-## Part 2: `ml/train.py` (Machine Learning Classifier)
-**Purpose:** Trains a predictive model to identify which physical attributes make a junction a "High-Impact Hotspot", independent of the arbitrary PDI math. Run *after* `pipeline.py`.
+## Part 2: `ml/train_all.py` (Unified ML Pipeline)
+**Purpose:** Trains multiple predictive models (Logistic Regression, XGBoost, CatBoost, Ensemble) to identify which physical attributes make a junction a "High-Impact Hotspot", independent of the arbitrary PDI math, and auto-selects the best one. Run *after* `pipeline.py`.
 
 ### Detailed Steps:
 1. **Feature Engineering & Label Generation (`[1/4]`)**
@@ -59,17 +59,19 @@ This document provides a fully descriptive, step-by-step breakdown of the three 
    - Splits the data: 75% for training, 25% for validation testing. Uses `stratify=y` to ensure the 40/60 class balance is maintained in both splits.
 
 3. **Model Training & Selection (`[3/4]`)**
-   - Constructs two Sklearn Pipelines (each containing a `StandardScaler`):
+   - Constructs Pipelines (each containing a `StandardScaler`) for multiple models:
      1. **Logistic Regression:** A linear classifier with `class_weight="balanced"`.
-     2. **Random Forest Classifier:** A non-linear decision tree ensemble (`max_depth=6`).
-   - **Evaluation:** Fits both models on the training set and evaluates them on the test set using the ROC AUC (Area Under the Receiver Operating Characteristic Curve) metric.
-   - **Selection:** Automatically selects the model with the higher AUC score.
-   - **Metrics:** Calculates rigorous evaluation metrics (Precision, Recall, F1, 5-Fold Cross-Validation AUC, Confusion Matrix) and dumps them to `ml/metrics.json`.
+     2. **XGBoost:** Gradient boosting framework (`scale_pos_weight` adjusted).
+     3. **CatBoost:** Advanced gradient boosting with `auto_class_weights="Balanced"`.
+     4. **Ensemble:** A soft voting classifier combining the above models.
+   - **Evaluation:** Fits all models on the training set and cross-validates.
+   - **Selection:** Automatically selects the production model via a strict tie-breaking sequence prioritizing F1-Score, then Recall, then AUC, then Precision.
+   - **Metrics:** Calculates rigorous evaluation metrics (Precision, Recall, F1, 5-Fold Cross-Validation AUC, Confusion Matrix) and dumps them to `ml/all_model_metrics.json`. Saves metadata to `ml/production_model.json`.
 
 4. **Saving & Inference (`[4/4]`)**
-   - Serializes the winning pipeline to `ml/model.pkl` using Pickle.
-   - Extracts and sorts feature importances (which variables drove the model's decisions) to `ml/feature_importance.json`.
-   - Re-predicts probabilities (`hotspot_prob`) for all 168 junctions and overwrites `junction_pdi.csv` to include these ML predictions for the frontend to display.
+   - Serializes the winning production pipeline to `ml/model.pkl` using Pickle.
+   - Extracts and sorts feature importances for supported models to individual `feature_importance_*.json` files.
+   - Re-predicts probabilities (`hotspot_prob`) for all 168 junctions and overwrites `junction_pdi.csv` and `junctions.geojson` to include these ML predictions for the frontend to display.
 
 ---
 
@@ -96,4 +98,4 @@ This document provides a fully descriptive, step-by-step breakdown of the three 
   - `/api/brief-pdf/<btp_code>`: Uses ReportLab (via `utils.pdf_generator.py`) to dynamically generate and serve a downloadable PDF summary of a specific junction.
 - **Dataset Upload (Async Pipeline):**
   - `/api/upload-dataset` (POST): Accepts a raw CSV upload. To prevent RAM blowouts on massive files, it uses `pandas.read_csv` with a `chunksize=50_000` to stream-validate required columns and count rows before saving to `data/raw/violations.csv`.
-  - `/api/run-pipeline` / `/api/run-training` (POST): Kickstarts the `pipeline.py` or `ml/train.py` scripts asynchronously.
+  - `/api/run-pipeline` / `/api/run-all-training` (POST): Kickstarts the `pipeline.py` or `ml/train_all.py` scripts asynchronously.

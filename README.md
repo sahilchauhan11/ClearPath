@@ -66,7 +66,7 @@ Output: 10 files written to `data/processed/`
 ### Step 3 — Train the ML model
 
 ```bash
-python ml/train.py
+python ml/train_all.py
 ```
 
 Expected runtime: 60–120 seconds.
@@ -75,13 +75,11 @@ What it does:
 - Engineers 22 junction-level features from raw violation records (temporal, spatial, violation-type, vehicle severity)
 - Labels junctions: PDI in the top 40% = high-impact hotspot (label 1)
 - Splits 75/25 train/test with stratification
-- Trains Logistic Regression and Random Forest with balanced class weights
-- Selects the best model by AUC on the held-out test set
-- Runs 5-fold cross-validation and reports mean AUC and standard deviation
-- Saves the trained pipeline to `ml/model.pkl`
-- Scores all 168 junctions with hotspot probability and merges into `junction_pdi.csv`
-
-Reported metrics on this dataset: AUC 0.981, F1 0.839, CV AUC 0.963 +/- 0.034
+- Trains Logistic Regression, XGBoost, CatBoost, and an Ensemble model
+- Selects the best production model via a strict tie-breaking sequence (F1 > Recall > AUC > Precision)
+- Runs 5-fold cross-validation for all models
+- Saves the trained production pipeline to `ml/model.pkl` and metrics to `ml/all_model_metrics.json`
+- Scores all 168 junctions with hotspot probability and merges into `junction_pdi.csv` and `junctions.geojson`
 
 ### Step 4 — Start the web application
 
@@ -99,7 +97,7 @@ gunicorn app:app --bind 0.0.0.0:5000 --workers 2
 
 ### Re-running from the UI
 
-Once the app is running, the ML Model page (`/model`) provides a training panel with step-by-step controls. "Re-run pipeline" and "Train model" buttons POST to `/api/run-pipeline` and `/api/run-training` respectively, execute the Python scripts server-side, stream a log console to the browser, and update the displayed metrics on completion. No terminal access is required for re-runs.
+Once the app is running, the ML Model page (`/model`) provides a training panel with step-by-step controls. "Re-run pipeline" and "Train model" buttons POST to `/api/run-pipeline` and `/api/run-all-training` respectively, execute the Python scripts server-side, stream a log console to the browser, and update the displayed metrics on completion. No terminal access is required for re-runs.
 
 ---
 
@@ -124,10 +122,11 @@ clearpath/
 |       \-- summary.json                <- Dashboard KPIs
 |
 +-- ml/
-|   +-- train.py                        <- ML training script (run after pipeline)
+|   +-- train_all.py                    <- ML training script (run after pipeline)
 |   +-- model.pkl                       <- Trained classifier (auto-generated)
-|   +-- metrics.json                    <- AUC, precision, recall, F1 (auto-generated)
-|   +-- feature_importance.json         <- Feature rankings (auto-generated)
+|   +-- production_model.json           <- Production model metadata (auto-generated)
+|   +-- all_model_metrics.json          <- Metrics for all trained models (auto-generated)
+|   +-- feature_importance_*.json       <- Feature rankings per model (auto-generated)
 |   \-- feature_names.json              <- Feature list for inference (auto-generated)
 |
 +-- static/
@@ -203,11 +202,12 @@ All five components are computed directly from the dataset. No external data. No
 | GET | `/api/vehicle-types` | Vehicle type distribution |
 | GET | `/api/monthly` | Month-by-month violation trend |
 | GET | `/api/dow` | Day-of-week distribution |
-| GET | `/api/model-metrics` | ML classifier metrics |
-| GET | `/api/feature-importance` | Feature importance ranking |
+| GET | `/api/all-model-metrics` | ML classifier metrics for all models |
+| GET | `/api/production-model` | Selected production model metadata |
+| GET | `/api/feature-importance/<model_id>`| Feature importance ranking for a specific model |
 | GET | `/api/brief-pdf/<btp_code>` | Download PDF enforcement brief |
 | POST | `/api/run-pipeline` | Trigger pipeline.py server-side |
-| POST | `/api/run-training` | Trigger ml/train.py server-side, returns updated metrics |
+| POST | `/api/run-all-training` | Trigger ml/train_all.py server-side, returns updated metrics |
 | POST | `/api/predict` | Score a junction given its feature values |
 
 ---
@@ -216,7 +216,7 @@ All five components are computed directly from the dataset. No external data. No
 
 Backend: Python 3.10+, Flask 3.0
 Data processing: pandas, numpy
-Machine learning: scikit-learn (LogisticRegression, RandomForestClassifier)
+Machine learning: scikit-learn (LogisticRegression, VotingClassifier), XGBoost, CatBoost
 Schedule optimizer: PuLP with greedy fallback
 PDF generation: ReportLab
 Frontend: Jinja2, Chart.js 4, Leaflet.js 1.9, vanilla JS
@@ -245,8 +245,8 @@ PuLP is optional. The optimizer falls back to greedy automatically. Remove it fr
 **`ERROR: Run pipeline.py first!`**
 The app checks for `data/processed/junction_pdi.csv` on startup. Run `python pipeline.py` before `python app.py`.
 
-**`WARNING: ML metrics not found`**
-The app runs without the ML model but the Model page will show empty metrics. Run `python ml/train.py` to generate them.
+**`WARNING: ML models not trained yet`**
+The app runs without the ML model but the Model page will show empty metrics. Run `python ml/train_all.py` to generate them.
 
 **Map shows no pins**
 Confirm `data/processed/junctions.geojson` exists and has features. Re-run `python pipeline.py` if not.
